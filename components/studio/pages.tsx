@@ -30,6 +30,7 @@ import {
 } from '@/lib/studio-content'
 import {StudioIdentity} from './identity'
 import {StudioClients} from './clients'
+import {StudioImpact} from './impact'
 import {CtaWaves} from './cta-waves'
 import {ContactIcons} from './footer'
 
@@ -251,6 +252,7 @@ export async function HomePage({locale}: {locale: Locale}) {
 						))}
 					</div>
 				</section>
+				<StudioImpact d={d} />
 				<StudioClients d={d} clients={clients} />
 				<section className="studio-section studio-wrap">
 					<SectionTitle
@@ -372,7 +374,7 @@ export async function ProjectPage({
 }) {
   const d = getDictionary(locale)
   const title = project.nda ? d.work.ndaTitle : project.title
-  const all = await getProjects(locale),
+  const all = (await getProjects(locale)).filter((item) => !item.archived || item.id === project.id),
     next =
       all[(all.findIndex((item) => item.id === project.id) + 1) % all.length]
   return (

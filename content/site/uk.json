@@ -32,6 +32,33 @@
     "showLess": "Показати менше клієнтів",
     "visit": "Відвідати сайт"
   },
+  "impact": {
+    "label": "Вплив у цифрах",
+    "title": "Що моя робота дає бізнесу",
+    "intro": "Добрий пошук і рекомендації товарів допомагають покупцям швидше знаходити потрібне, а магазинам більше продавати. Ось що вже дала моя робота.",
+    "stats": [
+      {
+        "value": 39,
+        "display": "{n}",
+        "label": "запущених магазинів"
+      },
+      {
+        "value": 64,
+        "display": "{n}",
+        "label": "інтернет-магазини, з якими я працював"
+      },
+      {
+        "value": 200,
+        "display": "€{n}k+",
+        "label": "річна вартість проєктів, які я запустив"
+      },
+      {
+        "value": 7,
+        "display": "{n}+",
+        "label": "e-commerce платформ, з якими я інтегрувався"
+      }
+    ]
+  },
   "home": {
     "workLabel": "01 / Вибрані роботи",
     "workTitle": "Дещо з того, що я створив",
@@ -163,6 +190,107 @@
     "mobilePreview": "Перегляд сайту на телефоні",
     "extension": "Переглянути розширення",
     "watchDemo": "Переглянути демо"
+  },
+  "openSource": {
+    "label": "Відкритий код",
+    "title": "Код, який прийняли інші команди",
+    "intro": "Я роблю внески у відкриті інструменти, якими сам користуюсь щодня. Їхні мейнтейнери переглянули цей код і випустили його для своїх користувачів.",
+    "items": [
+      {
+        "name": "Windhawk",
+        "url": "https://windhawk.net/",
+        "about": "Платформа для налаштування Windows з публічним каталогом модів.",
+        "stats": [
+          {
+            "value": "3",
+            "label": "моди в офіційному каталозі"
+          },
+          {
+            "value": "430+",
+            "label": "людей їх встановили"
+          },
+          {
+            "value": "6",
+            "label": "змерджених pull request-ів"
+          }
+        ],
+        "text": "Я написав і підтримую три моди. Taskbar Mini Folders додає на панель завдань Windows 11 папки з превʼю іконок 2×2. Automatic Folder Icons бере власну іконку папки без desktop.ini. Мова біля курсора показує поточну розкладку клавіатури поруч із вказівником миші.",
+        "links": [
+          {
+            "label": "Taskbar Mini Folders",
+            "url": "https://windhawk.net/mods/taskbar-mini-folders"
+          },
+          {
+            "label": "Automatic Folder Icons",
+            "url": "https://windhawk.net/mods/auto-folder-icons"
+          },
+          {
+            "label": "Language Cursor",
+            "url": "https://windhawk.net/mods/language-cursor"
+          }
+        ]
+      },
+      {
+        "name": "OpenLogi",
+        "url": "https://openlogi.org/",
+        "about": "Локальна альтернатива Logitech Options+, написана на Rust.",
+        "stats": [
+          {
+            "value": "27k",
+            "label": "зірок у проєкту на GitHub"
+          },
+          {
+            "value": "2",
+            "label": "pull request-и на розгляді"
+          }
+        ],
+        "text": "Мої два pull request-и дають змогу називати власні шорткати і показують біля курсора коротку підказку, що зробила дія, а також переробляють Actions Ring: кілька кілець, папки, зміна порядку і одна зрозуміла дія на елемент. Обидва на розгляді. Ще я переробив сторінку налаштувань вказівника; цю роботу поки не відправляв.",
+        "links": [
+          {
+            "label": "Pull request: Actions Rings",
+            "url": "https://github.com/AprilNEA/OpenLogi/pull/2843"
+          },
+          {
+            "label": "Pull request: іменовані шорткати",
+            "url": "https://github.com/AprilNEA/OpenLogi/pull/2832"
+          }
+        ],
+        "compare": [
+          {
+            "label": "Actions Ring",
+            "caption": "До: одне кільце з вісьмома фіксованими слотами. Після: кілька іменованих кілець з будь-якою кількістю елементів, папки і перетягування, а кільце видно в реальному розмірі.",
+            "before": "/content/openlogi-actions-ring-before.webp",
+            "after": "/content/openlogi-actions-ring-after.webp"
+          },
+          {
+            "label": "Іменовані шорткати",
+            "caption": "До: кнопка з комбінацією клавіш показувала лише самі клавіші, як Ctrl+Shift+P. Після: її можна назвати, наприклад «Палітра команд», і назва видна всюди.",
+            "before": "/content/openlogi-custom-shortcut-button-before.webp",
+            "after": "/content/openlogi-custom-shortcut-button-after.webp"
+          },
+          {
+            "label": "Власні дії",
+            "caption": "Після: елемент може натиснути клавіші, відкрити застосунок чи посилання, надрукувати текст або виконати команду. Ви обираєте один тип, а кнопка каже, що станеться, наприклад «Замінить ‘Вирізати’».",
+            "before": "/content/openlogi-actions-ring-before.webp",
+            "after": "/content/openlogi-own-actions-text-after.webp"
+          },
+          {
+            "label": "Сторінка вказівника",
+            "caption": "Дві врівноважені колонки, один стиль для всіх перемикачів і налаштування, що зʼявляються лише тоді, коли потрібні. Доведена за девʼять ітерацій.",
+            "before": "/content/openlogi-pointer-before.webp",
+            "after": "/content/openlogi-pointer-after.webp",
+            "status": "Ще не відправлено"
+          }
+        ]
+      }
+    ],
+    "beforeLabel": "До",
+    "afterLabel": "Після",
+    "sliderLabel": "Порівняти до і після"
+  },
+  "prototypes": {
+    "title": "Ранні прототипи",
+    "intro": "Невеликі експерименти і перші версії пізніших продуктів. Вони працюють, але новіші проєкти краще показують мою роботу."
   },
   "experience": {
     "label": "Для команд і рекрутерів",

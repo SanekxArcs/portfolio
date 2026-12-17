@@ -5,7 +5,14 @@ import {AnimatePresence, motion} from 'motion/react'
 import {ChevronDown} from 'lucide-react'
 import type {Dictionary} from '@/lib/i18n/dictionaries'
 
-type Client = {name: string; url: string; featured: boolean; linked: boolean}
+type Client = {
+  name: string
+  url: string
+  featured: boolean
+  linked: boolean
+  logo?: string
+  logoIsMark?: boolean
+}
 import {
   MotionNumber,
   MotionText,
@@ -18,25 +25,41 @@ export function StudioClients({d, clients}: {d: Dictionary; clients: Client[]}) 
   const reduced = useStudioReducedMotion()
   const featured = clients.filter((client) => client.featured)
   const remaining = clients.filter((client) => !client.featured)
-  const renderClient = (client: Client) => (
-    <li key={client.url}>
-      {client.linked ? (
-        <a
-          className="studio-client-name"
-          href={client.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`${client.name} — ${d.clients.visit}`}
-        >
-          <span>{client.name}</span>
-        </a>
-      ) : (
-        <div className="studio-client-name">
-          <span>{client.name}</span>
-        </div>
-      )}
-    </li>
-  )
+  // Logos are drawn as a mask in the text colour, so every brand sits in the same
+  // palette and follows the theme. A wordmark replaces the name; a symbol sits beside it.
+  const clientLabel = (client: Client) =>
+    client.logo ? (
+      <>
+        <span
+          className={`studio-client-logo${client.logoIsMark ? ' is-mark' : ''}`}
+          style={{'--logo': `url("${encodeURI(client.logo)}")`} as React.CSSProperties}
+          aria-hidden="true"
+        />
+        <span className={client.logoIsMark ? undefined : 'sr-only'}>{client.name}</span>
+      </>
+    ) : (
+      <span>{client.name}</span>
+    )
+  const renderClient = (client: Client) => {
+    const className = `studio-client-name${client.logo ? ' has-logo' : ''}${client.logoIsMark ? ' has-mark' : ''}`
+    return (
+      <li key={client.url}>
+        {client.linked ? (
+          <a
+            className={className}
+            href={client.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${client.name} — ${d.clients.visit}`}
+          >
+            {clientLabel(client)}
+          </a>
+        ) : (
+          <div className={className}>{clientLabel(client)}</div>
+        )}
+      </li>
+    )
+  }
 
   return (
     <section

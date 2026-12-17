@@ -32,6 +32,33 @@
     "showLess": "Show fewer clients",
     "visit": "Visit website"
   },
+  "impact": {
+    "label": "Impact in numbers",
+    "title": "What my work brings to a business",
+    "intro": "Good site search and product recommendations help customers find what they need faster, and help shops sell more. Here's what my work has added up to so far.",
+    "stats": [
+      {
+        "value": 39,
+        "display": "{n}",
+        "label": "shops taken live"
+      },
+      {
+        "value": 64,
+        "display": "{n}",
+        "label": "online shops I've worked with"
+      },
+      {
+        "value": 200,
+        "display": "€{n}k+",
+        "label": "yearly value of the projects I've launched"
+      },
+      {
+        "value": 7,
+        "display": "{n}+",
+        "label": "e-commerce platforms I've integrated with"
+      }
+    ]
+  },
   "home": {
     "workLabel": "01 / Selected work",
     "workTitle": "Some of the things I've built",
@@ -163,6 +190,107 @@
     "mobilePreview": "Mobile website preview",
     "extension": "View extension",
     "watchDemo": "Watch the demo"
+  },
+  "openSource": {
+    "label": "Open source",
+    "title": "Code other teams accepted",
+    "intro": "I contribute to open-source tools I use every day. Their maintainers reviewed this code and shipped it to their users.",
+    "items": [
+      {
+        "name": "Windhawk",
+        "url": "https://windhawk.net/",
+        "about": "A platform for customising Windows, with a public catalogue of mods.",
+        "stats": [
+          {
+            "value": "3",
+            "label": "mods in the official catalogue"
+          },
+          {
+            "value": "430+",
+            "label": "people installed them"
+          },
+          {
+            "value": "6",
+            "label": "pull requests merged"
+          }
+        ],
+        "text": "I wrote and maintain three mods. Taskbar Mini Folders adds folders with a 2×2 icon preview to the Windows 11 taskbar. Automatic Folder Icons uses a folder's own icon file without desktop.ini. Language Cursor shows the current keyboard layout next to the mouse pointer.",
+        "links": [
+          {
+            "label": "Taskbar Mini Folders",
+            "url": "https://windhawk.net/mods/taskbar-mini-folders"
+          },
+          {
+            "label": "Automatic Folder Icons",
+            "url": "https://windhawk.net/mods/auto-folder-icons"
+          },
+          {
+            "label": "Language Cursor",
+            "url": "https://windhawk.net/mods/language-cursor"
+          }
+        ]
+      },
+      {
+        "name": "OpenLogi",
+        "url": "https://openlogi.org/",
+        "about": "A local-first alternative to Logitech Options+, written in Rust.",
+        "stats": [
+          {
+            "value": "27k",
+            "label": "GitHub stars on the project"
+          },
+          {
+            "value": "2",
+            "label": "pull requests in review"
+          }
+        ],
+        "text": "My two pull requests let you name custom shortcuts and show a short note beside the pointer about what an action did, and rework the Actions Ring: several rings, folders, reordering and one clear action per item. Both are open for review. I've also redesigned the Pointer settings page; that work isn't submitted yet.",
+        "links": [
+          {
+            "label": "Pull request: Actions Rings",
+            "url": "https://github.com/AprilNEA/OpenLogi/pull/2843"
+          },
+          {
+            "label": "Pull request: named shortcuts",
+            "url": "https://github.com/AprilNEA/OpenLogi/pull/2832"
+          }
+        ],
+        "compare": [
+          {
+            "label": "Actions Ring",
+            "caption": "Before: one ring with eight fixed slots. After: several named rings with any number of items, folders and drag-to-reorder, with the ring shown at its real size.",
+            "before": "/content/openlogi-actions-ring-before.webp",
+            "after": "/content/openlogi-actions-ring-after.webp"
+          },
+          {
+            "label": "Named shortcuts",
+            "caption": "Before: a button set to a key combination showed only the raw keys, like Ctrl+Shift+P. After: you can name it, for example Command palette, and the name shows everywhere.",
+            "before": "/content/openlogi-custom-shortcut-button-before.webp",
+            "after": "/content/openlogi-custom-shortcut-button-after.webp"
+          },
+          {
+            "label": "Own actions",
+            "caption": "After: an item can press keys, open an app or link, type text or run a command. You pick one kind, and the button says what will happen, like “Will replace ‘Cut’”.",
+            "before": "/content/openlogi-actions-ring-before.webp",
+            "after": "/content/openlogi-own-actions-text-after.webp"
+          },
+          {
+            "label": "Pointer page",
+            "caption": "Two balanced columns, one style for every switch, and settings that appear only when they apply. Polished over nine design iterations.",
+            "before": "/content/openlogi-pointer-before.webp",
+            "after": "/content/openlogi-pointer-after.webp",
+            "status": "Not submitted yet"
+          }
+        ]
+      }
+    ],
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "sliderLabel": "Compare before and after"
+  },
+  "prototypes": {
+    "title": "Early prototypes",
+    "intro": "Small experiments and first versions of later products. They still work, but my newer projects show my work better."
   },
   "experience": {
     "label": "For teams & recruiters",

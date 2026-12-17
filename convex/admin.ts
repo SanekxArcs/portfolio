@@ -233,7 +233,14 @@ export const restoreFile = mutation({
 export const saveClients = mutation({
   args: {
     clients: v.array(
-      v.object({name: clientFields.name, url: clientFields.url, featured: clientFields.featured, linked: clientFields.linked}),
+      v.object({
+        name: clientFields.name,
+        url: clientFields.url,
+        featured: clientFields.featured,
+        linked: clientFields.linked,
+        logo: clientFields.logo,
+        logoIsMark: clientFields.logoIsMark,
+      }),
     ),
   },
   handler: async (ctx, {clients}) => {

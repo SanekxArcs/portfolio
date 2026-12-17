@@ -23,6 +23,8 @@ export type StudioProject = CvProject & {
   id: string
   slug: string
   featured: boolean
+  /** Early prototype: kept out of the main grid and listed in a collapsed block. */
+  archived: boolean
 }
 
 /** Every page reads this tag; the admin expires it after each save. */
@@ -70,12 +72,13 @@ export async function getProjects(locale: Locale): Promise<StudioProject[]> {
       id: project.slug,
       slug: project.slug,
       featured: project.featured,
+      archived: !!project.archived,
     }
   })
 }
 
 export async function getFeaturedProjects(locale: Locale) {
-  return (await getProjects(locale)).filter((project) => project.featured)
+  return (await getProjects(locale)).filter((project) => project.featured && !project.archived)
 }
 
 export async function getClients() {

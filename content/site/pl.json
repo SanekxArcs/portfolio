@@ -32,6 +32,33 @@
     "showLess": "Pokaż mniej klientów",
     "visit": "Odwiedź stronę"
   },
+  "impact": {
+    "label": "Wpływ w liczbach",
+    "title": "Co moja praca daje biznesowi",
+    "intro": "Dobra wyszukiwarka i rekomendacje produktów pomagają klientom szybciej znaleźć to, czego szukają, a sklepom więcej sprzedawać. Oto, co do tej pory dała moja praca.",
+    "stats": [
+      {
+        "value": 39,
+        "display": "{n}",
+        "label": "uruchomionych sklepów"
+      },
+      {
+        "value": 64,
+        "display": "{n}",
+        "label": "sklepy internetowe, z którymi pracowałem"
+      },
+      {
+        "value": 200,
+        "display": "€{n}k+",
+        "label": "rocznej wartości projektów, które wdrożyłem"
+      },
+      {
+        "value": 7,
+        "display": "{n}+",
+        "label": "platform e-commerce, z którymi się integrowałem"
+      }
+    ]
+  },
   "home": {
     "workLabel": "01 / Wybrane realizacje",
     "workTitle": "Kilka rzeczy, które zrobiłem",
@@ -163,6 +190,107 @@
     "mobilePreview": "Podgląd strony na telefonie",
     "extension": "Zobacz rozszerzenie",
     "watchDemo": "Obejrzyj demo"
+  },
+  "openSource": {
+    "label": "Open source",
+    "title": "Kod, który przyjęły inne zespoły",
+    "intro": "Rozwijam narzędzia open source, z których sam korzystam na co dzień. Ich opiekunowie przejrzeli ten kod i udostępnili go swoim użytkownikom.",
+    "items": [
+      {
+        "name": "Windhawk",
+        "url": "https://windhawk.net/",
+        "about": "Platforma do dostosowywania Windows z publicznym katalogiem modów.",
+        "stats": [
+          {
+            "value": "3",
+            "label": "mody w oficjalnym katalogu"
+          },
+          {
+            "value": "430+",
+            "label": "osób je zainstalowało"
+          },
+          {
+            "value": "6",
+            "label": "scalonych pull requestów"
+          }
+        ],
+        "text": "Napisałem i utrzymuję trzy mody. Taskbar Mini Folders dodaje do paska zadań Windows 11 foldery z podglądem ikon 2×2. Automatic Folder Icons używa własnej ikony folderu bez desktop.ini. Language Cursor pokazuje bieżący układ klawiatury obok kursora myszy.",
+        "links": [
+          {
+            "label": "Taskbar Mini Folders",
+            "url": "https://windhawk.net/mods/taskbar-mini-folders"
+          },
+          {
+            "label": "Automatic Folder Icons",
+            "url": "https://windhawk.net/mods/auto-folder-icons"
+          },
+          {
+            "label": "Language Cursor",
+            "url": "https://windhawk.net/mods/language-cursor"
+          }
+        ]
+      },
+      {
+        "name": "OpenLogi",
+        "url": "https://openlogi.org/",
+        "about": "Lokalna alternatywa dla Logitech Options+, napisana w Rust.",
+        "stats": [
+          {
+            "value": "27k",
+            "label": "gwiazdek projektu na GitHubie"
+          },
+          {
+            "value": "2",
+            "label": "pull requesty w recenzji"
+          }
+        ],
+        "text": "Moje dwa pull requesty pozwalają nazywać własne skróty i pokazują przy kursorze krótką notkę, co zrobiła akcja, a także przebudowują Actions Ring: kilka pierścieni, foldery, zmiana kolejności i jedna jasna akcja na element. Oba czekają na recenzję. Przeprojektowałem też stronę ustawień wskaźnika; tej pracy jeszcze nie zgłosiłem.",
+        "links": [
+          {
+            "label": "Pull request: Actions Rings",
+            "url": "https://github.com/AprilNEA/OpenLogi/pull/2843"
+          },
+          {
+            "label": "Pull request: nazwane skróty",
+            "url": "https://github.com/AprilNEA/OpenLogi/pull/2832"
+          }
+        ],
+        "compare": [
+          {
+            "label": "Actions Ring",
+            "caption": "Przed: jeden pierścień z ośmioma stałymi miejscami. Po: kilka nazwanych pierścieni z dowolną liczbą elementów, foldery i przeciąganie, a pierścień widać w prawdziwym rozmiarze.",
+            "before": "/content/openlogi-actions-ring-before.webp",
+            "after": "/content/openlogi-actions-ring-after.webp"
+          },
+          {
+            "label": "Nazwane skróty",
+            "caption": "Przed: przycisk ze skrótem pokazywał same klawisze, np. Ctrl+Shift+P. Po: możesz go nazwać, np. Paleta poleceń, i ta nazwa jest widoczna wszędzie.",
+            "before": "/content/openlogi-custom-shortcut-button-before.webp",
+            "after": "/content/openlogi-custom-shortcut-button-after.webp"
+          },
+          {
+            "label": "Własne akcje",
+            "caption": "Po: element może nacisnąć klawisze, otworzyć aplikację lub link, wpisać tekst albo uruchomić polecenie. Wybierasz jeden rodzaj, a przycisk mówi, co się stanie, np. „Zastąpi ‘Wytnij’”.",
+            "before": "/content/openlogi-actions-ring-before.webp",
+            "after": "/content/openlogi-own-actions-text-after.webp"
+          },
+          {
+            "label": "Strona wskaźnika",
+            "caption": "Dwie wyważone kolumny, jeden styl dla wszystkich przełączników i ustawienia, które pojawiają się tylko wtedy, gdy mają znaczenie. Dopracowana w dziewięciu iteracjach.",
+            "before": "/content/openlogi-pointer-before.webp",
+            "after": "/content/openlogi-pointer-after.webp",
+            "status": "Jeszcze nie zgłoszone"
+          }
+        ]
+      }
+    ],
+    "beforeLabel": "Przed",
+    "afterLabel": "Po",
+    "sliderLabel": "Porównaj przed i po"
+  },
+  "prototypes": {
+    "title": "Wczesne prototypy",
+    "intro": "Małe eksperymenty i pierwsze wersje późniejszych produktów. Nadal działają, ale nowsze projekty lepiej pokazują moją pracę."
   },
   "experience": {
     "label": "Dla zespołów i rekruterów",

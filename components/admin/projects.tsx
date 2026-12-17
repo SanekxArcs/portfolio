@@ -176,6 +176,11 @@ function ProjectEditor({
           <Toggle label="Independent project" checked={draft.petProject} onChange={(petProject) => set({petProject})} />
           <Toggle label="Under NDA (hides name and images)" checked={draft.nda} onChange={(nda) => set({nda})} />
           <Toggle label="Pinned" checked={draft.isPinned} onChange={(isPinned) => set({isPinned})} />
+          <Toggle
+            label="Early prototype (collapsed block)"
+            checked={!!draft.archived}
+            onChange={(archived) => set({archived})}
+          />
         </div>
       </Section>
 

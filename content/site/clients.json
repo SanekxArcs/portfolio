@@ -1,158 +1,268 @@
 [
   {
+    "name": "Geekay",
+    "url": "https://www.geekay.com/",
+    "featured": true,
+    "linked": true,
+    "logo": "/clients/geekay.png"
+  },
+  {
     "name": "8a",
     "url": "https://8a.pl/",
     "featured": true,
-    "linked": true
-  },
-  {
-    "name": "Many Mornings",
-    "url": "https://manymornings.pl/",
-    "featured": true,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/8a.png"
   },
   {
     "name": "Dekoria",
     "url": "https://dekoria.pl/",
     "featured": true,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/dekoria.png"
   },
   {
-    "name": "Geekay",
-    "url": "https://www.geekay.com/",
+    "name": "Cupio",
+    "url": "https://www.cupio.ro/",
     "featured": true,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/cupio.png"
   },
   {
-    "name": "Cefarm24",
-    "url": "https://www.cefarm24.pl/",
+    "name": "Biolabshop",
+    "url": "https://biolabshop.pl/",
     "featured": true,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/biolabshop.png"
+  },
+  {
+    "name": "Farmec",
+    "url": "https://www.farmec.ro/",
+    "featured": true,
+    "linked": true,
+    "logo": "/clients/farmec.png"
   },
   {
     "name": "Focus Garden",
     "url": "https://focusgarden.pl/",
     "featured": true,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/focus-garden.png"
+  },
+  {
+    "name": "XXLgastro",
+    "url": "https://xxlgastro.pro/",
+    "featured": true,
+    "linked": true,
+    "logo": "/clients/xxlgastro.png"
+  },
+  {
+    "name": "Cefarm24",
+    "url": "https://www.cefarm24.pl/",
+    "featured": true,
+    "linked": true,
+    "logo": "/clients/cefarm24.png"
+  },
+  {
+    "name": "Absulo",
+    "url": "https://www.absulo.de/",
+    "featured": true,
+    "linked": true,
+    "logo": "/clients/absulo.png"
+  },
+  {
+    "name": "Komfort",
+    "url": "https://www.komfort.pl/",
+    "featured": true,
+    "linked": true,
+    "logo": "/clients/komfort.png"
   },
   {
     "name": "Barron",
     "url": "https://barron.com/",
     "featured": true,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/barron.png"
   },
   {
-    "name": "HIFI international",
-    "url": "https://nova.hifi.lu/",
-    "featured": true,
-    "linked": false
-  },
-  {
-    "name": "Zumnorde",
-    "url": "https://www.zumnorde.de/",
+    "name": "Skalnik",
+    "url": "https://www.skalnik.pl/",
     "featured": false,
-    "linked": true
-  },
-  {
-    "name": "Pancernik",
-    "url": "https://pancernik.pl/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "PROMAG",
-    "url": "https://e-promag.pl/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "VAPE",
-    "url": "https://vape.co.uk/",
-    "featured": false,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/skalnik.png"
   },
   {
     "name": "Massi",
     "url": "https://massi.pl/pl/",
     "featured": false,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/massi.png"
   },
   {
-    "name": "4wall",
-    "url": "https://4wall.pl/",
+    "name": "O poziom wyżej",
+    "url": "https://opoziomwyzej.pl/",
     "featured": false,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/opoziomwyzej.png"
+  },
+  {
+    "name": "Febro",
+    "url": "https://febro.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/febro.png"
   },
   {
     "name": "Korallo",
     "url": "https://korallo.pl/",
     "featured": false,
-    "linked": true
-  },
-  {
-    "name": "SeliGift",
-    "url": "https://www.seligift.com/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "VERK",
-    "url": "https://verk.sklep.pl/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "XXLgastro",
-    "url": "https://xxlgastro.pro/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "8stars",
-    "url": "https://8stars.com/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "Supersportowy",
-    "url": "https://supersportowy.pl/",
-    "featured": false,
-    "linked": true
-  },
-  {
-    "name": "Internetowa Hurtownia",
-    "url": "https://internetowa-hurtownia.pl/main-eng.html",
-    "featured": false,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/korallo.png"
   },
   {
     "name": "Labera",
     "url": "https://labera.pl/",
     "featured": false,
-    "linked": true
+    "linked": true,
+    "logo": "/clients/labera.png"
   },
   {
-    "name": "XXLinox",
-    "url": "https://xxlinox.com/",
+    "name": "E-LiQ",
+    "url": "https://e-liq.pl/",
     "featured": false,
-    "linked": false
+    "linked": true,
+    "logo": "/clients/e-liq.png"
   },
   {
-    "name": "Cefarm",
-    "url": "https://cefarm.pl/",
+    "name": "Mood Scent Bar",
+    "url": "https://moodscentbar.com/",
     "featured": false,
-    "linked": false
+    "linked": true,
+    "logo": "/clients/mood-scent-bar.png"
   },
   {
-    "name": "Multilek",
-    "url": "https://multilek.pl/",
+    "name": "SUEZ Izolacje",
+    "url": "https://suez.com.pl/",
     "featured": false,
-    "linked": false
+    "linked": true,
+    "logo": "/clients/suez.png"
   },
   {
-    "name": "Aptenet",
-    "url": "https://aptenet.pl/",
+    "name": "Supersportowy",
+    "url": "https://supersportowy.pl/",
     "featured": false,
-    "linked": false
+    "linked": true,
+    "logo": "/clients/supersportowy.png"
+  },
+  {
+    "name": "VERK",
+    "url": "https://verk.sklep.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/verk.png"
+  },
+  {
+    "name": "PROMAG",
+    "url": "https://e-promag.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/promag.png"
+  },
+  {
+    "name": "8stars",
+    "url": "https://8stars.com/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/8stars.png"
+  },
+  {
+    "name": "Equip",
+    "url": "https://equip.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/equip.png"
+  },
+  {
+    "name": "Best Diamonds",
+    "url": "https://bestdiamonds.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/best-diamonds.png"
+  },
+  {
+    "name": "Dogitary",
+    "url": "https://dogitary.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/dogitary.png"
+  },
+  {
+    "name": "Gifthome",
+    "url": "https://gifthome.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/gifthome.png"
+  },
+  {
+    "name": "4fizjo",
+    "url": "https://4fizjo.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/4fizjo.png"
+  },
+  {
+    "name": "Homla",
+    "url": "https://homla.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/homla.png"
+  },
+  {
+    "name": "VAPE",
+    "url": "https://vape.co.uk/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/vape.png"
+  },
+  {
+    "name": "Zumnorde",
+    "url": "https://www.zumnorde.de/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/zumnorde.png"
+  },
+  {
+    "name": "SeliGift",
+    "url": "https://www.seligift.com/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/seligift.png"
+  },
+  {
+    "name": "Primagran",
+    "url": "https://primagran.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/primagran.png"
+  },
+  {
+    "name": "4wall",
+    "url": "https://4wall.pl/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/4wall.png"
+  },
+  {
+    "name": "Elis Design",
+    "url": "https://www.elisdesign.cz/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/elisdesign.png"
+  },
+  {
+    "name": "Yerbamarket",
+    "url": "https://yerbamarket.com/",
+    "featured": false,
+    "linked": true,
+    "logo": "/clients/yerbamarket.png"
   }
 ]

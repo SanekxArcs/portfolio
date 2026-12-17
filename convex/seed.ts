@@ -3,6 +3,7 @@
  *   npx convex run seed:importContent
  *   npx convex run seed:migrateImages
  *   npx convex run seed:migrateProfileFiles
+ *   npx convex run seed:importClients   (replaces only the client list)
  */
 import {v} from 'convex/values'
 import profileJson from '../content/profile.json'
@@ -14,6 +15,7 @@ import profileUk from '../content/site/profile-uk.json'
 import projectsPl from '../content/site/projects-pl.json'
 import projectsUk from '../content/site/projects-uk.json'
 import {internal} from './_generated/api'
+import {projectFields} from './schema'
 import type {Id} from './_generated/dataModel'
 import {internalAction, internalMutation, internalQuery} from './_generated/server'
 
@@ -166,6 +168,80 @@ export const importContent = internalMutation({
 
     for (const [order, client] of clientsJson.entries()) await ctx.db.insert('clients', {...client, order})
     return {projects: projectIndex.length, experience: p.workExperience.length, clients: clientsJson.length}
+  },
+})
+
+/** Replaces the client list with content/site/clients.json and leaves the rest alone. */
+export const importClients = internalMutation({
+  args: {},
+  handler: async (ctx) => {
+    for (const client of await ctx.db.query('clients').collect()) await ctx.db.delete(client._id)
+    for (const [order, client] of clientsJson.entries()) await ctx.db.insert('clients', {...client, order})
+    return {clients: clientsJson.length}
+  },
+})
+
+/** Sets flags on projects by slug, e.g. {"slugs": ["movie-browser"], "archived": true}. */
+export const setProjectFlags = internalMutation({
+  args: {slugs: v.array(v.string()), archived: v.optional(v.boolean()), featured: v.optional(v.boolean())},
+  handler: async (ctx, {slugs, archived, featured}) => {
+    const patch = {
+      ...(archived === undefined ? {} : {archived}),
+      ...(featured === undefined ? {} : {featured}),
+    }
+    const missing: string[] = []
+    for (const slug of slugs) {
+      const project = await ctx.db
+        .query('projects')
+        .withIndex('by_slug', (q) => q.eq('slug', slug))
+        .first()
+      if (project) await ctx.db.patch(project._id, patch)
+      else missing.push(slug)
+    }
+    return {updated: slugs.length - missing.length, missing}
+  },
+})
+
+/** Reads one project by slug (for scripted edits). */
+export const getProject = internalQuery({
+  args: {slug: v.string()},
+  handler: async (ctx, {slug}) =>
+    ctx.db
+      .query('projects')
+      .withIndex('by_slug', (q) => q.eq('slug', slug))
+      .first(),
+})
+
+/** Inserts or replaces a project by slug. A new project goes to the end unless order is given. */
+export const putProject = internalMutation({
+  args: {project: v.object({...projectFields, order: v.optional(v.number())})},
+  handler: async (ctx, {project}) => {
+    const existing = await ctx.db
+      .query('projects')
+      .withIndex('by_slug', (q) => q.eq('slug', project.slug))
+      .first()
+    if (existing) {
+      await ctx.db.replace(existing._id, {...project, order: project.order ?? existing.order})
+      return {updated: project.slug}
+    }
+    const last = await ctx.db.query('projects').withIndex('by_order').order('desc').first()
+    await ctx.db.insert('projects', {...project, order: project.order ?? (last?.order ?? -1) + 1})
+    return {inserted: project.slug}
+  },
+})
+
+/** Puts the given slugs first, in this order; the rest keep their relative order after them. */
+export const orderProjects = internalMutation({
+  args: {slugs: v.array(v.string())},
+  handler: async (ctx, {slugs}) => {
+    const all = await ctx.db.query('projects').withIndex('by_order').collect()
+    const rank = (slug: string) => {
+      const i = slugs.indexOf(slug)
+      return i === -1 ? slugs.length : i
+    }
+    const sorted = [...all].sort((a, b) => rank(a.slug) - rank(b.slug) || a.order - b.order)
+    await Promise.all(sorted.map((project, order) => ctx.db.patch(project._id, {order})))
+    return sorted.map((project) => project.slug)
   },
 })
 

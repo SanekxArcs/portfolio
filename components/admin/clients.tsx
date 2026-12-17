@@ -14,7 +14,7 @@ export function ClientsView() {
   return (
     <ClientsEditor
       key={clients.map((client) => client._id).join()}
-      initial={clients.map(({name, url, featured, linked}) => ({name, url, featured, linked}))}
+      initial={clients.map(({name, url, featured, linked, logo, logoIsMark}) => ({name, url, featured, linked, logo, logoIsMark}))}
     />
   )
 }
@@ -34,7 +34,16 @@ function ClientsEditor({initial}: {initial: Client[]}) {
         <Button
           disabled={saving || !valid}
           onClick={() =>
-            run(() => save({clients: clients.map((client) => ({...client, name: client.name.trim(), url: client.url.trim()}))}))
+            run(() =>
+              save({
+                clients: clients.map((client) => ({
+                  ...client,
+                  name: client.name.trim(),
+                  url: client.url.trim(),
+                  logo: client.logo?.trim() || undefined,
+                })),
+              }),
+            )
           }
         >
           {saving ? 'Saving…' : 'Save & publish'}
@@ -46,16 +55,24 @@ function ClientsEditor({initial}: {initial: Client[]}) {
         create={() => ({name: '', url: '', featured: false, linked: true})}
         addLabel="Add client"
         render={(client, update) => (
-          <div className="grid items-end gap-4 sm:grid-cols-[1fr_1.4fr_auto]">
+          <div className="grid items-end gap-4 sm:grid-cols-[1fr_1.4fr_1.2fr_auto]">
             <Field label="Name">
               <TextInput value={client.name} onChange={(name) => update({...client, name})} />
             </Field>
             <Field label="Website">
               <TextInput value={client.url} onChange={(url) => update({...client, url})} placeholder="https://" />
             </Field>
+            <Field label="Logo">
+              <TextInput value={client.logo ?? ''} onChange={(logo) => update({...client, logo})} placeholder="/clients/name.png" />
+            </Field>
             <div className="flex gap-5 pb-2">
               <Toggle label="Featured" checked={client.featured} onChange={(featured) => update({...client, featured})} />
               <Toggle label="Linked" checked={client.linked} onChange={(linked) => update({...client, linked})} />
+              <Toggle
+                label="Symbol only"
+                checked={!!client.logoIsMark}
+                onChange={(logoIsMark) => update({...client, logoIsMark})}
+              />
             </div>
           </div>
         )}

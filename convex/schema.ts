@@ -44,6 +44,8 @@ export const projectFields = {
   petProject: v.boolean(),
   isPinned: v.boolean(),
   nda: v.boolean(),
+  /** An early prototype: listed only in the collapsed "Early prototypes" block. */
+  archived: v.optional(v.boolean()),
   /** Screenshots shown when the project has no captured media. */
   gallery: v.array(image),
   media: v.optional(
@@ -130,6 +132,10 @@ export const clientFields = {
   url: v.string(),
   featured: v.boolean(),
   linked: v.boolean(),
+  /** Path to a single-colour logo (PNG/SVG with transparency), drawn in the text colour. */
+  logo: v.optional(v.string()),
+  /** The logo is a symbol without the brand name, so the name is shown next to it. */
+  logoIsMark: v.optional(v.boolean()),
 }
 
 export default defineSchema({
