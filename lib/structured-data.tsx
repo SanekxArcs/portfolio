@@ -14,6 +14,10 @@ const ids = {
 }
 const absolute = (path: string) => (path.startsWith('http') ? path : siteUrl + path)
 const languageCodes = {en: 'en', pl: 'pl', uk: 'uk'} as const
+/** Convex profile skill lists can carry stray whitespace ("Vite ") or repeats across the two lists. */
+const uniqueTrimmed = (values: (string | null | undefined)[]) => [
+  ...new Set(values.map((value) => value?.trim()).filter((value): value is string => Boolean(value))),
+]
 
 async function personNode(locale: Locale) {
   const profile = await getLocalizedProfile(locale)
@@ -22,12 +26,12 @@ async function personNode(locale: Locale) {
     '@id': ids.person,
     name: profile.name,
     jobTitle: profile.role,
-    url: `${siteUrl}/${locale}/experience`,
+    url: `${siteUrl}/${locale}`,
     image: profile.profilePhotoUrl ? absolute(profile.profilePhotoUrl) : undefined,
     sameAs: profile.links?.map((link) => link.link).filter(Boolean),
     address: {'@type': 'PostalAddress', addressCountry: 'PL'},
     knowsLanguage: ['uk', 'pl', 'en'],
-    knowsAbout: [...(profile.skillsFrontend ?? []), ...(profile.skillsBackend ?? [])].slice(0, 16),
+    knowsAbout: uniqueTrimmed([...(profile.skillsFrontend ?? []), ...(profile.skillsBackend ?? [])]).slice(0, 16),
     worksFor: {'@id': ids.business},
   }
 }
@@ -44,6 +48,10 @@ function businessNode(locale: Locale) {
     description: d.meta.description,
     founder: {'@id': ids.person},
     address: {'@type': 'PostalAddress', addressCountry: 'PL'},
+    areaServed: [
+      {'@type': 'Country', name: 'Poland'},
+      {'@type': 'Place', name: 'European Union'},
+    ],
     availableLanguage: locales.map((language) => languageCodes[language]),
     makesOffer: d.services.items.map((item) => ({
       '@type': 'Offer',
