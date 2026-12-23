@@ -263,9 +263,6 @@ function ProfileEditor({doc}: {doc: Doc<'profile'>}) {
           <Field label="Logo URL">
             <TextInput value={draft.logoUrl} onChange={(logoUrl) => set({logoUrl})} />
           </Field>
-          <Field label="Online CV URL" hint="The “view online” link next to the download button.">
-            <TextInput value={draft.cvUrl} onChange={(cvUrl) => set({cvUrl})} />
-          </Field>
         </div>
       </Section>
 

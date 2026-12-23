@@ -599,23 +599,12 @@ export async function ExperiencePage({locale}: {locale: Locale}) {
           <p>
             <MotionText name="text-e-intro-1" text={e.intro} />
           </p>
-          {/* Everything about the CV sits together: the file, the online copy and its language. */}
+          {/* Everything about the CV sits together: the file and its language. */}
           <div className="studio-actions">
             {p.cvFileUrl && (
               <a href={p.cvFileUrl} download className="studio-button primary">
                 <Download size={16} aria-hidden="true" />
                 <MotionText name="text-e-download-1" text={e.download} />
-              </a>
-            )}
-            {p.cvUrl && (
-              <a
-                href={p.cvUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="studio-button secondary"
-              >
-                <MotionText name="text-e-view-1" text={e.view} />
-                <ExternalLink size={15} aria-hidden="true" />
               </a>
             )}
           </div>

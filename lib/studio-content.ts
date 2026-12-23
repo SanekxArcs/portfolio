@@ -104,7 +104,6 @@ export async function getLocalizedProfile(locale: Locale): Promise<CvProfile> {
     about: pick(profile.about, locale),
     logoUrl: profile.logoUrl,
     profilePhotoUrl: profile.profilePhotoUrl,
-    cvUrl: profile.cvUrl,
     // Served through /cv so the link stays same-origin and downloads with a proper filename.
     cvFileUrl: profile.cvFileUrl ? '/cv' : undefined,
     contacts: profile.contacts,

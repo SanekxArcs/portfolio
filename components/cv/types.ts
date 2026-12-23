@@ -71,7 +71,6 @@ export type CvProfile = {
   profilePhotoUrl?: string | null
   vcardQrUrl?: string | null
   vcardUrl?: string | null
-  cvUrl?: string | null
   cvFileUrl?: string | null
   contacts?: CvContacts | null
   links: CvLink[] | null
