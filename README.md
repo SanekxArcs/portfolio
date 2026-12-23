@@ -38,7 +38,7 @@ npm run build
 
 One shared homepage leads to services, a filterable work gallery with 33 project pages per language, a dedicated experience/CV page, and a project/hiring contact form.
 
-The form calls the public Convex mutation `enquiries:submit`. It validates the input, applies the honeypot and rate limits, saves the enquiry in the `enquiries` table and schedules an email to the profile's address through Resend. `emailStatus` and `emailError` on each row show whether Resend accepted that email. Set `RESEND_API_KEY` and `RESEND_FROM_EMAIL` (an address on a domain verified in Resend) in the Convex deployment's environment variables. Read enquiries in the Convex dashboard.
+The form calls the public Convex mutation `enquiries:submit`. It validates the input, applies the honeypot and rate limits, saves the enquiry in the `enquiries` table and schedules an email to `ADMIN_EMAIL` through Resend. `emailStatus` and `emailError` on each row show whether Resend accepted that email. Set `RESEND_API_KEY` and `RESEND_FROM_EMAIL` (an address on a domain verified in Resend) in the Convex deployment's environment variables. Read enquiries in the Convex dashboard.
 
 The live site uses the project's production Convex deployment. Pushing to `main` deploys only the site, so deploy changes in `convex/` to production separately, before the push.
 

@@ -87,9 +87,7 @@ export const clearLimit = internalMutation({
 export const forDelivery = internalQuery({
   args: {id: v.id('enquiries')},
   handler: async (ctx, {id}) => {
-    const enquiry = await ctx.db.get(id)
-    const profile = await ctx.db.query('profile').first()
-    return enquiry && {enquiry, recipient: profile?.contacts.email}
+    return ctx.db.get(id)
   },
 })
 
@@ -110,14 +108,14 @@ export const recordDelivery = internalMutation({
 export const deliver = internalAction({
   args: {id: v.id('enquiries'), attempt: v.number()},
   handler: async (ctx, {id, attempt}) => {
-    const found = await ctx.runQuery(internal.enquiries.forDelivery, {id})
-    if (!found) return
-    const {enquiry, recipient} = found
-    const {RESEND_API_KEY: key, RESEND_FROM_EMAIL: from} = process.env
+    const enquiry = await ctx.runQuery(internal.enquiries.forDelivery, {id})
+    if (!enquiry) return
+    // The admin's own inbox, not the public profile address: that one only forwards here.
+    const {RESEND_API_KEY: key, RESEND_FROM_EMAIL: from, ADMIN_EMAIL: recipient} = process.env
     let error: string
     let retry = false
     if (!key || !from || !recipient) {
-      error = 'Email is not configured: RESEND_API_KEY, RESEND_FROM_EMAIL or the profile email is missing.'
+      error = 'Email is not configured: RESEND_API_KEY, RESEND_FROM_EMAIL or ADMIN_EMAIL is missing.'
     } else {
       try {
         const response = await fetch('https://api.resend.com/emails', {
