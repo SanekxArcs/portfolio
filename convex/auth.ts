@@ -2,6 +2,7 @@ import {Password} from '@convex-dev/auth/providers/Password'
 import {convexAuth, getAuthUserId} from '@convex-dev/auth/server'
 import {ConvexError} from 'convex/values'
 import type {QueryCtx} from './_generated/server'
+import {hashPassword, verifyPassword} from './password'
 
 const isAdminEmail = (email: unknown) =>
   typeof email === 'string' &&
@@ -11,6 +12,8 @@ const isAdminEmail = (email: unknown) =>
 export const {auth, signIn, signOut, store, isAuthenticated} = convexAuth({
   providers: [
     Password({
+      // The default Scrypt runs in JS and exceeds Convex's 1s limit for mutations.
+      crypto: {hashSecret: hashPassword, verifySecret: verifyPassword},
       // Only the address in ADMIN_EMAIL may create an account or sign in.
       profile(params) {
         if (!isAdminEmail(params.email)) throw new ConvexError('This account cannot sign in.')

@@ -38,6 +38,16 @@ function Centered({children}: {children: React.ReactNode}) {
   return <main className="grid min-h-dvh place-items-center p-6 text-center">{<div className="grid gap-4">{children}</div>}</main>
 }
 
+/** Convex hides server error details in production, so only name a cause we can be sure of. */
+function signInError(error: unknown, flow: 'signIn' | 'signUp') {
+  const message = errorMessage(error)
+  if (message.includes('cannot sign in')) return 'This email is not allowed.'
+  if (message.includes('InvalidAccountId') || message.includes('InvalidSecret')) return 'Wrong email or password.'
+  return flow === 'signIn'
+    ? 'Could not sign in. Check the email and password. If they are correct, see the Convex logs.'
+    : 'Could not create the account. It may already exist, or the server failed: see the Convex logs.'
+}
+
 function SignIn() {
   const {signIn} = useAuthActions()
   const [flow, setFlow] = useState<'signIn' | 'signUp'>('signIn')
@@ -51,18 +61,13 @@ function SignIn() {
         className="grid w-full max-w-sm gap-5 rounded-2xl border border-line bg-panel p-7"
         onSubmit={async (event) => {
           event.preventDefault()
+          if (flow === 'signUp' && password.length < 8) return setError('Use at least 8 characters.')
           setBusy(true)
           setError('')
           try {
             await signIn('password', {email, password, flow})
           } catch (caught) {
-            setError(
-              flow === 'signIn'
-                ? 'Wrong email or password.'
-                : errorMessage(caught).includes('cannot sign in')
-                  ? 'This email is not allowed.'
-                  : 'Could not create the account. Use at least 8 characters.',
-            )
+            setError(signInError(caught, flow))
           } finally {
             setBusy(false)
           }
