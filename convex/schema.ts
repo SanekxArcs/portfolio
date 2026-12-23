@@ -152,4 +152,25 @@ export default defineSchema({
     profilePhotoUrl: v.optional(v.string()),
   }),
   clients: defineTable(clientFields).index('by_order', ['order']),
+  // Contact form submissions. No public function reads them.
+  enquiries: defineTable({
+    mode: v.union(v.literal('project'), v.literal('hiring')),
+    name: v.string(),
+    email: v.string(),
+    type: v.string(),
+    brief: v.string(),
+    budget: v.string(),
+    timeline: v.string(),
+    locale: v.string(),
+    emailStatus: v.union(v.literal('pending'), v.literal('sent'), v.literal('failed')),
+    /** Resend's id of the notification email. */
+    emailId: v.optional(v.string()),
+    emailError: v.optional(v.string()),
+  }),
+  // Accepted enquiries per key in the current window; rows are deleted when it ends.
+  enquiryLimits: defineTable({
+    key: v.string(),
+    count: v.number(),
+    expiresAt: v.number(),
+  }).index('by_key', ['key']),
 })

@@ -6,8 +6,8 @@ import {smoothEase, useStudioReducedMotion} from './motion-text'
 
 import {MotionText} from '@/components/studio/motion-text'
 
-import {useState, type FormEvent} from 'react'
-import {Check, Copy} from 'lucide-react'
+import {useEffect, useRef, useState, type FormEvent} from 'react'
+import {Check} from 'lucide-react'
 import {
   Select,
   SelectContent,
@@ -15,18 +15,25 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select'
+import {api} from '@/convex/_generated/api'
+import {enquiryLimits, parseEnquiry} from '@/convex/enquiryRules'
 import type {Dictionary} from '@/lib/i18n/dictionaries'
+import type {Locale} from '@/lib/i18n/locales'
 
 // Volatile tab memory only: keep a brief while switching language, never persist contact details.
 const unsentFields: Record<string, string> = {}
 
+type EnquiryError = 'invalid' | 'limited' | 'failed'
+
 export function EnquiryForm({
   d,
+  locale,
   email,
   initialMode,
   initialService,
 }: {
   d: Dictionary
+  locale: Locale
   email: string
   initialMode: 'project' | 'hiring'
   initialService: string
@@ -34,29 +41,63 @@ export function EnquiryForm({
   const [fields, setFields] = useState(() => ({...unsentFields}))
   const [mode, setMode] = useState(initialMode)
   const reduced = useStudioReducedMotion()
-  const [error, setError] = useState('')
-  const [draft, setDraft] = useState<{subject: string; body: string} | null>(
-    null,
-  )
-  const [copyStatus, setCopyStatus] = useState('')
-  function submit(event: FormEvent<HTMLFormElement>) {
+  const [error, setError] = useState<EnquiryError | null>(null)
+  const [status, setStatus] = useState<'editing' | 'sending' | 'sent'>('editing')
+  // State updates too late to stop a second submit in the same tick.
+  const inFlight = useRef(false)
+  const sentPanel = useRef<HTMLDivElement>(null)
+  // The submit button is gone, so move focus to the confirmation that replaced it.
+  useEffect(() => {
+    if (status === 'sent') sentPanel.current?.focus({preventScroll: true})
+  }, [status])
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (inFlight.current) return
     const data = new FormData(event.currentTarget)
-    const value = (key: string) => String(data.get(key) || '').trim()
-    if (
-      !value('name') ||
-      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value('email')) ||
-      !value('brief')
-    ) {
-      setError(d.contact.invalid)
+    const value = (key: string) => String(data.get(key) ?? '')
+    const enquiry = parseEnquiry({
+      mode,
+      name: value('name'),
+      email: value('email'),
+      type: value('type'),
+      brief: value('brief'),
+      budget: value('budget'),
+      timeline: value('timeline'),
+    })
+    if (!enquiry) {
+      setError('invalid')
       return
     }
-    setError('')
-    const subject =
-      mode === 'project' ? d.contact.subjectProject : d.contact.subjectHiring
-    const body = `${d.contact.name}: ${value('name')}\n${d.contact.email}: ${value('email')}\n${d.contact.type}: ${mode === 'hiring' ? d.contact.roleType : value('type')}\n\n${value('brief')}\n\n${d.contact.budget}: ${value('budget') || d.contact.unknown}\n${d.contact.timeline}: ${value('timeline') || d.contact.unknown}`
-    setDraft({subject, body})
-    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+    inFlight.current = true
+    setError(null)
+    setStatus('sending')
+    try {
+      // Loaded on submit: the rest of the public site needs no Convex client.
+      const {ConvexHttpClient} = await import('convex/browser')
+      const client = new ConvexHttpClient(process.env.NEXT_PUBLIC_CONVEX_URL!, {
+        fetch: (input, init) =>
+          fetch(input, {...init, signal: AbortSignal.timeout(20_000)}),
+      })
+      const result = await client.mutation(api.enquiries.submit, {
+        ...enquiry,
+        locale,
+        website: value('website'),
+      })
+      if (result === 'accepted') {
+        for (const key of Object.keys(unsentFields)) delete unsentFields[key]
+        setFields({})
+        setStatus('sent')
+        return
+      }
+      setError(result === 'rejected' ? 'failed' : result)
+      setStatus('editing')
+    } catch (cause) {
+      console.error('The enquiry was not sent.', cause)
+      setError('failed')
+      setStatus('editing')
+    } finally {
+      inFlight.current = false
+    }
   }
   return (
     <div className="enquiry-panel">
@@ -67,10 +108,11 @@ export function EnquiryForm({
             key={value}
             type="button"
             aria-pressed={mode === value}
+            disabled={status === 'sending'}
             onClick={() => {
               setMode(value)
-              setError('')
-              setDraft(null)
+              setError(null)
+              setStatus('editing')
               const url = new URL(window.location.href)
               url.searchParams.set('intent', value)
               window.history.replaceState(null, '', url)
@@ -91,7 +133,7 @@ export function EnquiryForm({
       </div>
       <MotionSize>
         <AnimatePresence initial={false} mode="popLayout">
-          {!draft && (
+          {status !== 'sent' && (
             <motion.form
               key="form"
               initial={{opacity: 0, y: 8}}
@@ -100,13 +142,15 @@ export function EnquiryForm({
               transition={{duration: reduced ? 0 : 0.2, ease: smoothEase}}
               onSubmit={submit}
               noValidate
+              aria-busy={status === 'sending'}
               onChange={(event) => {
                 const target = event.target
                 if (
                   (target instanceof HTMLInputElement ||
                     target instanceof HTMLSelectElement ||
                     target instanceof HTMLTextAreaElement) &&
-                  target.name
+                  target.name &&
+                  target.name !== 'website'
                 ) {
                   const value =
                     target.name === 'type'
@@ -128,8 +172,8 @@ export function EnquiryForm({
                     defaultValue={fields.name ?? ''}
                     autoComplete="name"
                     required
-                    maxLength={100}
-                    aria-describedby={error ? 'enquiry-error' : undefined}
+                    maxLength={enquiryLimits.name}
+                    aria-describedby={error === 'invalid' ? 'enquiry-error' : undefined}
                   />
                 </label>
                 <label>
@@ -141,8 +185,8 @@ export function EnquiryForm({
                     type="email"
                     autoComplete="email"
                     required
-                    maxLength={254}
-                    aria-describedby={error ? 'enquiry-error' : undefined}
+                    maxLength={enquiryLimits.email}
+                    aria-describedby={error === 'invalid' ? 'enquiry-error' : undefined}
                   />
                 </label>
               </div>
@@ -231,13 +275,13 @@ export function EnquiryForm({
                   defaultValue={fields.brief ?? ''}
                   required
                   rows={5}
-                  maxLength={3000}
+                  maxLength={enquiryLimits.brief}
                   placeholder={
                     mode === 'project'
                       ? d.contact.briefProject
                       : d.contact.briefHiring
                   }
-                  aria-describedby={error ? 'enquiry-error' : undefined}
+                  aria-describedby={error === 'invalid' ? 'enquiry-error' : undefined}
                 />
               </label>
               <div className="enquiry-row">
@@ -247,7 +291,7 @@ export function EnquiryForm({
                     name="budget"
                     aria-label={d.contact.budget}
                     defaultValue={fields.budget ?? ''}
-                    maxLength={100}
+                    maxLength={enquiryLimits.budget}
                     placeholder={d.contact.unknown}
                   />
                 </label>
@@ -257,10 +301,21 @@ export function EnquiryForm({
                     name="timeline"
                     aria-label={d.contact.timeline}
                     defaultValue={fields.timeline ?? ''}
-                    maxLength={100}
+                    maxLength={enquiryLimits.timeline}
                     placeholder={d.contact.unknown}
                   />
                 </label>
+              </div>
+              {/* Honeypot: off-screen and out of the tab order, so only bots fill it in. */}
+              <div className="enquiry-trap" aria-hidden="true">
+                <input
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  data-1p-ignore
+                  data-lpignore="true"
+                />
               </div>
               <AnimatePresence initial={false}>
                 {error && (
@@ -273,72 +328,56 @@ export function EnquiryForm({
                     id="enquiry-error"
                     role="alert"
                   >
-                    <MotionText text={error} />
+                    <MotionText text={d.contact[error]} />
+                    {error !== 'invalid' && email && (
+                      <>
+                        {' '}
+                        <a href={`mailto:${email}`}>{email}</a>
+                      </>
+                    )}
                   </motion.p>
                 )}
               </AnimatePresence>
-              <button className="studio-button primary" type="submit">
-                <MotionText text={d.contact.submit} />
+              <button
+                className="studio-button primary"
+                type="submit"
+                aria-disabled={status === 'sending'}
+              >
+                <MotionText
+                  text={status === 'sending' ? d.contact.sending : d.contact.submit}
+                />
               </button>
               <p className="enquiry-note">
                 <MotionText text={d.contact.note} />
               </p>
             </motion.form>
           )}
-          {draft && (
+          {status === 'sent' && (
             <motion.div
-              className="enquiry-draft"
-              key="draft"
+              className="enquiry-sent"
+              key="sent"
+              ref={sentPanel}
+              tabIndex={-1}
+              role="status"
               initial={{opacity: 0, y: 8}}
               animate={{opacity: 1, y: 0}}
               exit={{opacity: 0, y: -6}}
               transition={{duration: reduced ? 0 : 0.25, ease: smoothEase}}
             >
-              <p role="status">
-                <Check size={18} />
-                <MotionText text={d.contact.ready} />
-              </p>
               <h2>
-                <MotionText text={d.contact.preview} />
+                <Check size={24} aria-hidden="true" />
+                <MotionText text={d.contact.sentTitle} />
               </h2>
-              <textarea
-                aria-label={d.contact.preview}
-                readOnly
-                value={`${draft.subject}\n\n${draft.body}`}
-                rows={10}
-              />
-              <div className="studio-actions">
-                <button
-                  type="button"
-                  className="studio-button secondary"
-                  onClick={() => {
-                    setDraft(null)
-                    setCopyStatus('')
-                  }}
-                >
-                  <MotionText text={d.contact.back} />
-                </button>
-                <button
-                  type="button"
-                  className="studio-button primary"
-                  onClick={async () => {
-                    try {
-                      await navigator.clipboard.writeText(
-                        `${draft.subject}\n\n${draft.body}`,
-                      )
-                      setCopyStatus(d.contact.copied)
-                    } catch {
-                      setCopyStatus(d.contact.copyError)
-                    }
-                  }}
-                >
-                  <Copy size={15} />
-                  <MotionText text={d.contact.copy} />
-                </button>
-              </div>
-              <p role="status">
-                <MotionText text={copyStatus} />
+              <p>
+                <MotionText text={d.contact.sent} />
               </p>
+              <button
+                type="button"
+                className="studio-button secondary"
+                onClick={() => setStatus('editing')}
+              >
+                <MotionText text={d.contact.another} />
+              </button>
             </motion.div>
           )}
         </AnimatePresence>

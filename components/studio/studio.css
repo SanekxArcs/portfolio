@@ -1140,24 +1140,35 @@ body.reduce-motion .studio-header-plate {
   font-size: 14px;
   margin-bottom: 20px;
 }
-.enquiry-draft > p:first-child {
-  display: flex;
-  align-items: start;
-  gap: 12px;
-  color: var(--studio-green);
-  font-size: 15px;
-  margin-bottom: 30px;
+.enquiry-error a {
+  text-decoration: underline;
+  overflow-wrap: anywhere;
 }
-.enquiry-draft h2 {
+.enquiry-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.enquiry-panel button[aria-disabled='true'] {
+  opacity: 0.65;
+}
+.enquiry-sent:focus {
+  outline: none;
+}
+.enquiry-sent h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-size: 24px;
 }
-.enquiry-draft > .studio-actions {
-  margin-top: 22px;
-  gap: 12px;
+.enquiry-sent h2 svg {
+  flex: none;
+  color: var(--studio-green);
 }
-.enquiry-draft > p:last-child {
-  font-size: 14px;
-  margin-top: 16px;
+.enquiry-sent p {
+  margin: 14px 0 26px;
 }
 .contact-aside {
   padding-top: 20px;

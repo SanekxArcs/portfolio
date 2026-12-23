@@ -11,6 +11,8 @@
 import type * as admin from "../admin.js";
 import type * as auth from "../auth.js";
 import type * as content from "../content.js";
+import type * as enquiries from "../enquiries.js";
+import type * as enquiryRules from "../enquiryRules.js";
 import type * as http from "../http.js";
 import type * as password from "../password.js";
 import type * as seed from "../seed.js";
@@ -25,6 +27,8 @@ declare const fullApi: ApiFromModules<{
   admin: typeof admin;
   auth: typeof auth;
   content: typeof content;
+  enquiries: typeof enquiries;
+  enquiryRules: typeof enquiryRules;
   http: typeof http;
   password: typeof password;
   seed: typeof seed;

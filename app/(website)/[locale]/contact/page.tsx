@@ -34,6 +34,7 @@ export default async function Page({params, searchParams}: Props) {
         <EnquiryForm
           key={String(query.intent) + String(query.service)}
           d={d}
+          locale={locale}
           email={profile.contacts?.email ?? ''}
           initialMode={query.intent === 'hiring' ? 'hiring' : 'project'}
           initialService={query.service ?? ''}
