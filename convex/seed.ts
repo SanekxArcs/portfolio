@@ -303,6 +303,7 @@ export const pendingImages = internalQuery({
         project.media?.desktop,
         project.media?.mobile,
         project.media?.detail,
+        ...(project.media?.more ?? []),
       ].flatMap((item) => (item?.path && !item.storageId ? [item.path] : [])),
     })),
 })
@@ -321,6 +322,7 @@ export const attachImage = internalMutation({
         desktop: swap(project.media.desktop),
         mobile: project.media.mobile && swap(project.media.mobile),
         detail: project.media.detail && swap(project.media.detail),
+        more: project.media.more?.map(swap),
       },
     })
   },

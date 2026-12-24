@@ -369,6 +369,12 @@ export async function ProjectPage({
 }) {
   const d = getDictionary(locale)
   const title = project.nda ? d.work.ndaTitle : project.title
+  // Captures are pre-compressed, with known sizes to reserve their space.
+  const {detail, detailWidth, detailHeight, more = []} = project.media ?? {}
+  const captures = new Map<string, {width?: number; height?: number}>([
+    ...(detail ? [[detail, {width: detailWidth, height: detailHeight}] as const] : []),
+    ...more.map((item) => [item.url, item] as const),
+  ])
   const all = (await getProjects(locale)).filter((item) => !item.archived || item.id === project.id),
     next =
       all[(all.findIndex((item) => item.id === project.id) + 1) % all.length]
@@ -489,17 +495,9 @@ export async function ProjectPage({
 								<Image
 									key={url}
 									src={url!}
-									unoptimized={project.media?.detail === url}
-									width={
-										project.media?.detail === url
-											? (project.media.detailWidth ?? 1400)
-											: 1400
-									}
-									height={
-										project.media?.detail === url
-											? (project.media.detailHeight ?? 950)
-											: 950
-									}
+									unoptimized={captures.has(url!)}
+									width={captures.get(url!)?.width ?? 1400}
+									height={captures.get(url!)?.height ?? 950}
 									sizes="100vw"
 									alt={`${d.work.imageAlt} — ${title} / ${index + 2}`}
 									data-reveal

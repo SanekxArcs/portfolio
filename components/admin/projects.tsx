@@ -220,6 +220,13 @@ function ProjectEditor({
               <ImageField label="Mobile" optional value={media.mobile} onChange={(mobile) => set({media: {...media, mobile}})} />
               <ImageField label="Detail" optional value={media.detail} onChange={(detail) => set({media: {...media, detail}})} />
             </div>
+            <Repeater
+              items={media.more ?? []}
+              onChange={(more) => set({media: {...media, more: more.length ? more : undefined}})}
+              create={() => ({})}
+              addLabel="Add screenshot"
+              render={(image, update) => <ImageField label="More screenshots" value={image} onChange={(next) => update(next ?? {})} />}
+            />
             <div className="grid gap-4 sm:grid-cols-3">
               <Field label="Captured from">
                 <TextInput value={media.sourceUrl} onChange={(sourceUrl) => set({media: {...media, sourceUrl}})} />

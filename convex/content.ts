@@ -47,6 +47,15 @@ export const snapshot = query({
             desktop: (await imageUrl(ctx, media.desktop)) ?? '',
             mobile: await imageUrl(ctx, media.mobile),
             detail: await imageUrl(ctx, media.detail),
+            more: (
+              await Promise.all(
+                (media.more ?? []).map(async ({width, height, ...item}) => ({
+                  url: (await imageUrl(ctx, item)) ?? '',
+                  width,
+                  height,
+                })),
+              )
+            ).filter((item) => item.url),
           },
         })),
       ),

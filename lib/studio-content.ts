@@ -12,6 +12,7 @@ export type ProjectMedia = {
   detail?: string
   detailWidth?: number
   detailHeight?: number
+  more?: {url: string; width?: number; height?: number}[]
   capturedOn: string
   sourceUrl: string
   resolvedUrl?: string
@@ -66,7 +67,12 @@ export async function getProjects(locale: Locale): Promise<StudioProject[]> {
       isPinned: project.isPinned,
       nda: project.nda,
       imageUrls: media
-        ? [media.desktop, ...(media.detail ? [media.detail] : [])]
+        ? [
+            media.desktop,
+            ...(media.detail ? [media.detail] : []),
+            // Absent until the Convex functions that return it are deployed.
+            ...(media.more ?? []).map((item) => item.url),
+          ]
         : project.gallery,
       ...(media ? {media} : {}),
       id: project.slug,

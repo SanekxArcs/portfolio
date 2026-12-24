@@ -55,6 +55,12 @@ export const projectFields = {
       detail: v.optional(image),
       detailWidth: v.optional(v.number()),
       detailHeight: v.optional(v.number()),
+      /** Further screenshots for the case page, shown after the detail capture. */
+      more: v.optional(
+        v.array(
+          v.object({...image.fields, width: v.optional(v.number()), height: v.optional(v.number())}),
+        ),
+      ),
       video: v.optional(v.string()),
       kind: v.optional(v.union(v.literal('website'), v.literal('desktop'), v.literal('extension'))),
       capturedOn: v.string(),

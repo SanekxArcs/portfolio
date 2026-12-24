@@ -76,6 +76,7 @@ const storageIds = (project: Doc<'projects'>) =>
     project.media?.desktop,
     project.media?.mobile,
     project.media?.detail,
+    ...(project.media?.more ?? []),
   ].flatMap((item) => (item?.storageId ? [item.storageId] : []))
 
 async function nextOrder(ctx: MutationCtx, table: 'projects' | 'experience') {
