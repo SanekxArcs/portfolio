@@ -2,6 +2,7 @@ import {ConvexHttpClient} from 'convex/browser'
 import {unstable_cache} from 'next/cache'
 import {api} from '@/convex/_generated/api'
 import type {CvProfile, CvProject} from '@/components/cv/types'
+import {getDictionary} from '@/lib/i18n/dictionaries'
 import type {Locale} from '@/lib/i18n/locales'
 
 export type ProjectMedia = {
@@ -52,12 +53,18 @@ const pick = <T,>(value: Localized<T>, locale: Locale): T => {
   return translated && (!Array.isArray(translated) || translated.length) ? translated : value.en
 }
 
+/** What a confidential project is called on the site: never the stored title. */
+const ndaTitle = (slug: string, locale: Locale) => {
+  const {ndaTitles, ndaTitle: fallback} = getDictionary(locale).work
+  return (ndaTitles as Record<string, string>)[slug] ?? fallback
+}
+
 export async function getProjects(locale: Locale): Promise<StudioProject[]> {
   const {projects} = await loadContent()
   return projects.map((project) => {
     const media = project.nda ? undefined : project.media
     return {
-      title: project.title,
+      title: project.nda ? ndaTitle(project.slug, locale) : project.title,
       description: pick(project.description, locale),
       features: pick(project.features, locale),
       technologies: project.technologies,

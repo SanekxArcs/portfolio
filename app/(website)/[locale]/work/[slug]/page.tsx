@@ -40,9 +40,7 @@ export async function generateMetadata({params}: Props) {
     locale,
     '/work/' + slug,
     'work',
-    project.nda
-      ? getDictionary(locale).work.ndaTitle
-      : (project.title ?? undefined),
+    project.title ?? undefined,
     project.nda
       ? getDictionary(locale).work.nda
       : snippet(project.description),

@@ -55,7 +55,7 @@ export function SectionTitle({
     </div>
   )
 }
-export function StudioCta({locale, d}: {locale: Locale; d: Dictionary}) {
+export function StudioCta({locale, d, showExperience = true}: {locale: Locale; d: Dictionary; showExperience?: boolean}) {
   return (
     <section className="studio-cta studio-wrap" data-reveal>
       <div className="studio-cta-inner">
@@ -66,9 +66,11 @@ export function StudioCta({locale, d}: {locale: Locale; d: Dictionary}) {
           <Link href={`/${locale}/contact`} className="studio-button primary">
             <MotionText name="text-d-cta-button-1" text={d.cta.button} />
           </Link>
-          <Link href={`/${locale}/experience`} className="studio-text-link">
-            <MotionText name="text-d-cta-secondary-1" text={d.cta.secondary} />
-          </Link>
+          {showExperience && (
+            <Link href={`/${locale}/experience`} className="studio-text-link">
+              <MotionText name="text-d-cta-secondary-1" text={d.cta.secondary} />
+            </Link>
+          )}
         </div>
         <div className="cta-art-clip"><CtaWaves /></div>
         <div className="cta-logo-dock" data-logo-dock aria-hidden="true" />
@@ -368,7 +370,7 @@ export async function ProjectPage({
   project: StudioProject
 }) {
   const d = getDictionary(locale)
-  const title = project.nda ? d.work.ndaTitle : project.title
+  const title = project.title
   // Captures are pre-compressed, with known sizes to reserve their space.
   const {detail, detailWidth, detailHeight, more = []} = project.media ?? {}
   const captures = new Map<string, {width?: number; height?: number}>([
@@ -389,7 +391,7 @@ export async function ProjectPage({
 					</h1>
 					<p className="case-kind">
 						{project.nda
-							? d.work.confidential
+							? d.work.confidentialKind
 							: project.petProject
 								? d.work.independentKind
 								: d.work.commercialKind}
@@ -509,7 +511,7 @@ export async function ProjectPage({
           <Link href={`/${locale}/work/${next.slug}`}>
             <div>
               <span className="studio-eyebrow"><MotionText text={d.work.related} /></span>
-              <span className="case-next-title">{next.nda ? d.work.ndaTitle : next.title}</span>
+              <span className="case-next-title">{next.title}</span>
             </div>
             <ArrowUpRight aria-hidden="true" />
           </Link>
@@ -581,7 +583,7 @@ export async function ExperiencePage({locale}: {locale: Locale}) {
       <section id="profile" className="studio-career-hero studio-wrap">
         <div>
           <h1>
-            <MotionText text={p.name} />
+            <MotionText text={e.name} />
           </h1>
           <p className="career-role">
             <MotionText name="text-e-role-1" text={e.role} />
@@ -853,7 +855,7 @@ export async function ExperiencePage({locale}: {locale: Locale}) {
           <MotionText name="text-d-home-allWork-2" text={d.home.allWork} />
         </Link>
       </div>
-      <StudioCta locale={locale} d={d} />
+      <StudioCta locale={locale} d={d} showExperience={false} />
     </>
   )
 }

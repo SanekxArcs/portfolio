@@ -16,9 +16,9 @@
     "eyebrow": "Niezależny programista · O.D. EMPOWER",
     "line1": "Tworzę strony",
     "line2": "i aplikacje internetowe",
-    "intro": "Jestem Oleksandr. Mieszkam w Polsce i tworzę strony oraz aplikacje internetowe dla firm. Dołączam też do zespołów, które potrzebują programisty.",
+    "intro": "Jestem Oleksandr, mieszkam w Polsce. Realizuję projekty dla firm, a także dołączam do zespołów, które potrzebują programisty.",
     "primary": "Porozmawiajmy o projekcie",
-    "secondary": "Poznaj moje doświadczenie",
+    "secondary": "Zobacz moje doświadczenie",
     "caption": "Obróć logo albo kliknij, żeby mnie poznać",
     "scroll": "Przewiń i odkryj",
     "location": "Mieszkam w Polsce · Pracuję zdalnie",
@@ -28,13 +28,13 @@
     "label": "Doświadczenie z klientami",
     "title": "Marki, z którymi pracowałem",
     "intro": "Pracowałem przy ich projektach w różnych firmach i zespołach.",
-    "showAll": "Zobacz wszystkich klientów",
+    "showAll": "Pokaż wszystkich klientów",
     "showLess": "Pokaż mniej klientów",
     "visit": "Odwiedź stronę"
   },
   "impact": {
     "title": "Co moja praca daje firmom",
-    "intro": "Dobra wyszukiwarka i rekomendacje produktów pomagają klientom szybciej znaleźć to, czego szukają, a sklepom więcej sprzedawać.",
+    "intro": "Pomagam sklepom internetowym wdrażać wyszukiwarkę i rekomendacje produktów, żeby klienci szybciej znajdowali to, czego szukają, a sklepy więcej sprzedawały.",
     "stats": [
       {
         "value": 39,
@@ -65,11 +65,11 @@
     "allWork": "Zobacz wszystkie realizacje",
     "servicesLabel": "02 / W czym pomagam",
     "servicesTitle": "W czym mogę pomóc",
-    "allServices": "Poznaj usługi",
+    "allServices": "Zobacz usługi",
     "aboutLabel": "04 / O mnie",
-    "aboutTitle": "Rozmawiasz bezpośrednio ze mną",
-    "aboutText": "Jestem Oleksandr Dzisiak, full-stack developer i Solution Engineering Consultant. Gdy piszesz do O.D. EMPOWER, odpowiadam ja. Sam też planuję i buduję Twój projekt.",
-    "aboutLink": "Poznaj moje doświadczenie",
+    "aboutTitle": "Pracujesz bezpośrednio ze mną",
+    "aboutText": "Pracuję jako full-stack developer i Solution Engineering Consultant. Prowadzę O.D. EMPOWER: sam odpisuję na wiadomości, planuję projekt i go realizuję.",
+    "aboutLink": "Zobacz moje doświadczenie",
     "hiring": "Rozbudowujesz zespół?",
     "hiringText": "Zobacz moje doświadczenie, umiejętności i CV.",
     "aboutRole": "Full-stack developer / Solution Engineering Consultant"
@@ -92,7 +92,7 @@
       },
       {
         "id": "applications",
-        "title": "Aplikacje i narzędzia webowe",
+        "title": "Aplikacje internetowe i narzędzia",
         "text": "Aplikacja dla klientów lub wewnętrzne narzędzie, które ułatwi pracę zespołowi.",
         "deliverables": [
           "Produkty dla klientów i MVP",
@@ -117,7 +117,7 @@
         "deliverables": [
           "Czytelniejszy interfejs i wygodna wersja mobilna",
           "Szybsze ładowanie i poprawki dostępności",
-          "Porządkowanie kodu i komponenty do ponownego użycia"
+          "Porządkowanie kodu i komponenty wielokrotnego użytku"
         ]
       }
     ],
@@ -166,11 +166,11 @@
   "work": {
     "label": "Realizacje i eksperymenty",
     "title": "Projekty, przy których pracowałem",
-    "intro": "Prace dla klientów, projekty zespołowe i moje własne narzędzia. Przy każdym opisuję, do czego służy i nad czym pracowałem.",
+    "intro": "Prace dla klientów, projekty zespołowe i moje własne narzędzia. Przy każdym projekcie opisuję, do czego służy i co zrobiłem.",
     "all": "Wszystkie",
     "commercial": "Komercyjne",
-    "independent": "Własne projekty",
-    "confidential": "Projekty poufne",
+    "independent": "Własne",
+    "confidential": "Poufne",
     "commercialKind": "Projekt komercyjny",
     "independentKind": "Projekt własny",
     "view": "Poznaj projekt",
@@ -188,11 +188,18 @@
     "empty": "Brak projektów w tej kategorii.",
     "mobilePreview": "Podgląd strony na telefonie",
     "extension": "Zobacz rozszerzenie",
-    "watchDemo": "Obejrzyj demo"
+    "watchDemo": "Obejrzyj demo",
+    "confidentialKind": "Projekt poufny",
+    "ndaTitles": {
+      "confidential-commerce": "Sklep firmy z branży OZE",
+      "confidential-launch": "Strona na premierę produktu",
+      "confidential-campaign": "Landing page kampanii",
+      "confidential-nuxt-commerce": "Wielojęzyczny sklep internetowy"
+    }
   },
   "openSource": {
-    "title": "Moja praca przy open source",
-    "intro": "Rozwijam narzędzia, z których sam korzystam na co dzień. Część tego kodu jest już wydana, a część czeka na code review.",
+    "title": "Mój wkład w open source",
+    "intro": "Współtworzę narzędzia, z których sam korzystam na co dzień. Część moich zmian jest już wydana, a część czeka na code review.",
     "items": [
       {
         "name": "Windhawk",
@@ -205,14 +212,14 @@
           },
           {
             "value": "430+",
-            "label": "osób je zainstalowało"
+            "label": "osób zainstalowało moje mody"
           },
           {
             "value": "6",
             "label": "przyjętych pull requestów"
           }
         ],
-        "text": "Napisałem i utrzymuję trzy mody. Taskbar Mini Folders dodaje do paska zadań Windows 11 foldery z podglądem ikon 2×2. Automatic Folder Icons używa własnej ikony folderu bez desktop.ini. Language Cursor pokazuje bieżący układ klawiatury obok kursora myszy.",
+        "text": "Napisałem i utrzymuję trzy mody. Taskbar Mini Folders dodaje do paska zadań Windows 11 foldery z podglądem ikon 2×2. Automatic Folder Icons ustawia folderowi ikonę z pliku, który w nim leży, bez potrzeby tworzenia desktop.ini. Language Cursor pokazuje bieżący układ klawiatury obok wskaźnika myszy.",
         "links": [
           {
             "label": "Taskbar Mini Folders",
@@ -231,7 +238,7 @@
       {
         "name": "OpenLogi",
         "url": "https://openlogi.org/",
-        "about": "Lokalna alternatywa dla Logitech Options+, napisana w Rust.",
+        "about": "Działająca lokalnie alternatywa dla Logitech Options+, napisana w języku Rust.",
         "stats": [
           {
             "value": "27k",
@@ -242,10 +249,10 @@
             "label": "pull requesty w trakcie code review"
           }
         ],
-        "text": "Pierwszy pull request pozwala nazywać własne skróty i pokazuje przy kursorze, co zrobiła akcja. Drugi przebudowuje Actions Ring: kilka pierścieni, foldery, zmiana kolejności i jedna akcja na element. Oba czekają na code review. Przeprojektowałem też stronę ustawień wskaźnika, ale tej zmiany jeszcze nie zgłosiłem.",
+        "text": "Jeden pull request pozwala nazywać własne skróty i pokazuje przy wskaźniku, co zrobiła akcja. Drugi przebudowuje Actions Ring: kilka pierścieni, foldery, zmiana kolejności i jedna akcja na element. Przeprojektowałem też stronę ustawień wskaźnika, ale tej zmiany jeszcze nie zgłosiłem.",
         "links": [
           {
-            "label": "Pull request: Actions Rings",
+            "label": "Pull request: Actions Ring",
             "url": "https://github.com/AprilNEA/OpenLogi/pull/2843"
           },
           {
@@ -256,28 +263,28 @@
         "compare": [
           {
             "label": "Actions Ring",
-            "caption": "Przed: jeden pierścień z ośmioma stałymi miejscami. Po: kilka nazwanych pierścieni z dowolną liczbą elementów, foldery i przeciąganie, a pierścień widać w prawdziwym rozmiarze.",
+            "caption": "Przed: jeden pierścień z ośmioma stałymi miejscami. Po: kilka nazwanych pierścieni z dowolną liczbą elementów, foldery i zmiana kolejności przez przeciąganie. Podgląd w ustawieniach pokazuje pierścień w rzeczywistym rozmiarze.",
             "before": "/content/openlogi-actions-ring-before.webp",
             "after": "/content/openlogi-actions-ring-after.webp"
           },
           {
             "label": "Nazwane skróty",
-            "caption": "Przed: przycisk ze skrótem pokazywał same klawisze, np. Ctrl+Shift+P. Po: możesz go nazwać, np. Paleta poleceń, i ta nazwa jest widoczna wszędzie.",
+            "caption": "Przed: przycisk ze skrótem pokazywał same klawisze, np. Ctrl+Shift+P. Po: możesz go nazwać, np. „Paleta poleceń”, i ta nazwa jest widoczna wszędzie.",
             "before": "/content/openlogi-custom-shortcut-button-before.webp",
             "after": "/content/openlogi-custom-shortcut-button-after.webp"
           },
           {
             "label": "Własne akcje",
-            "caption": "Po: element może nacisnąć klawisze, otworzyć aplikację lub link, wpisać tekst albo uruchomić polecenie. Wybierasz jeden rodzaj, a przycisk pokazuje, co się stanie, np. „Zastąpi «Wytnij»”.",
+            "caption": "Element może nacisnąć klawisze, otworzyć aplikację lub link, wpisać tekst albo uruchomić polecenie. Wybierasz jeden rodzaj akcji, a przycisk pokazuje, co się stanie, np. „Zastąpi «Wytnij»”.",
             "before": "/content/openlogi-actions-ring-before.webp",
             "after": "/content/openlogi-own-actions-text-after.webp"
           },
           {
-            "label": "Strona wskaźnika",
+            "label": "Strona ustawień wskaźnika",
             "caption": "Dwie kolumny, jeden styl przełączników i ustawienia widoczne tylko wtedy, gdy są potrzebne.",
             "before": "/content/openlogi-pointer-before.webp",
             "after": "/content/openlogi-pointer-after.webp",
-            "status": "Jeszcze nie zgłoszone"
+            "status": "Jeszcze niezgłoszone"
           }
         ]
       }
@@ -288,7 +295,7 @@
   },
   "prototypes": {
     "title": "Wczesne prototypy",
-    "intro": "Małe eksperymenty i pierwsze wersje późniejszych produktów. Nadal działają, ale nowsze projekty lepiej pokazują moją pracę."
+    "intro": "Małe eksperymenty i pierwsze wersje późniejszych produktów. Nadal działają, ale nowsze projekty lepiej pokazują, co potrafię."
   },
   "experience": {
     "label": "Dla zespołów i rekruterów",
@@ -305,7 +312,7 @@
     "backend": "Backend i dane",
     "devops": "Narzędzia i wdrożenia",
     "other": "Pozostałe umiejętności",
-    "strengths": "Jak pracuję",
+    "strengths": "Przykłady z mojej pracy",
     "education": "Wykształcenie",
     "courses": "Kursy i wyróżnienia",
     "interests": "Poza codzienną pracą",
@@ -313,7 +320,7 @@
     "glance": "W skrócie",
     "location": "Lokalizacja",
     "relocation": "Relokacja",
-    "relocationYes": "Gotowość do relokacji",
+    "relocationYes": "Możliwa",
     "relocationNo": "Obecnie bez relokacji",
     "availability": "Wymiar pracy",
     "contract": "Forma współpracy",
@@ -329,18 +336,19 @@
     "polish": "Polski",
     "english": "Angielski",
     "website": "Strona firmy",
-    "contractType": "Kontrakt"
+    "contractType": "Kontrakt",
+    "name": "Oleksandr Dzisiak"
   },
   "contact": {
     "label": "Porozmawiajmy",
     "title": "Opowiedz, czego potrzebujesz",
-    "intro": "Potrzebujesz strony, aplikacji albo programisty w zespole? Wyślij mi kilka szczegółów, a odpowiem.",
+    "intro": "Potrzebujesz strony, aplikacji albo programisty do zespołu? Napisz w kilku zdaniach, o co chodzi, a odpowiem.",
     "project": "Mam projekt",
     "hiring": "Szukam programisty",
     "name": "Twoje imię",
     "email": "Twój e-mail",
     "type": "Czego potrzebujesz?",
-    "brief": "Kilka słów o pomyśle",
+    "brief": "Krótki opis",
     "briefProject": "Co chcesz zbudować, dla kogo i jaki cel chcesz osiągnąć?",
     "briefHiring": "Opowiedz o stanowisku, zespole i formie współpracy.",
     "budget": "Budżet (opcjonalnie)",
@@ -350,14 +358,14 @@
     "note": "Wiadomość zostanie zapisana i wysłana do mnie e-mailem. Użyję Twoich danych tylko po to, by odpowiedzieć.",
     "sending": "Wysyłanie…",
     "sentTitle": "Wiadomość wysłana",
-    "sent": "Dziękuję. Mam Twoją wiadomość i odpowiem e-mailem.",
+    "sent": "Dziękuję. Dostałem Twoją wiadomość i odpowiem e-mailem.",
     "another": "Wyślij kolejną wiadomość",
     "failed": "Nie udało się potwierdzić wysłania wiadomości. Tekst nadal tu jest, więc spróbuj ponownie albo napisz bezpośrednio:",
     "limited": "Za dużo wiadomości w krótkim czasie. Spróbuj za godzinę albo napisz bezpośrednio:",
     "direct": "Wolisz skontaktować się bezpośrednio?",
     "emailAction": "Napisz e-mail",
     "phoneAction": "Zadzwoń do Oleksandra",
-    "social": "Znajdź mnie również tutaj",
+    "social": "Znajdziesz mnie też tutaj",
     "otherType": "Coś innego",
     "invalid": "Podaj imię, poprawny e-mail i krótki opis."
   },
@@ -365,19 +373,19 @@
     "label": "Masz projekt?",
     "title": "Opowiedz mi, nad czym pracujesz",
     "button": "Napisz do mnie",
-    "secondary": "Lub poznaj moje doświadczenie"
+    "secondary": "Albo zobacz moje doświadczenie"
   },
   "footer": {
     "text": "Strony i aplikacje internetowe Oleksandra Dzisiaka.",
     "top": "Na górę",
-    "rights": "Niezależny programista, Polska.",
+    "rights": "Niezależny programista, mieszkam w Polsce.",
     "built": "Projekt i wykonanie: Oleksandr",
     "email": "Napisz e-mail",
     "phone": "Zadzwoń",
     "heading": "Masz pomysł na projekt?",
     "localTime": "Mój czas lokalny",
     "anyTime": "Możesz pisać do mnie o każdej porze",
-    "copy": "Kopiuj e-mail",
+    "copy": "Skopiuj e-mail",
     "copied": "E-mail skopiowany",
     "write": "Otwórz w aplikacji pocztowej"
   },
@@ -402,10 +410,10 @@
   "identity": {
     "photo": "Pokaż zdjęcie profilowe",
     "logo": "Pokaż logo",
-    "meet": "Kliknij, aby mnie poznać",
-    "return": "Kliknij, aby wrócić do logo",
-    "tap": "Dotknij, aby mnie poznać",
-    "tapReturn": "Dotknij, aby wrócić"
+    "meet": "Kliknij, żeby mnie poznać",
+    "return": "Kliknij, żeby wrócić do logo",
+    "tap": "Dotknij, żeby mnie poznać",
+    "tapReturn": "Dotknij, żeby wrócić"
   },
   "meta": {
     "home": "Strony i aplikacje Oleksandra Dzisiaka",
@@ -415,20 +423,20 @@
     "contact": "Porozmawiajmy o projekcie lub współpracy",
     "description": "Oleksandr Dzisiak tworzy strony, aplikacje internetowe i integracje pod marką O.D. EMPOWER. Zobacz projekty, usługi i doświadczenie.",
     "descriptions": {
-      "services": "Strony internetowe, landing page'e, aplikacje webowe, integracje i automatyzacja od O.D. EMPOWER. Omów projekt bezpośrednio z Oleksandrem Dzisiakiem.",
-      "work": "Zobacz strony, aplikacje webowe, rozszerzenia przeglądarki i własne produkty Oleksandra Dzisiaka wraz z opisem, funkcjami i technologiami.",
+      "services": "Strony internetowe, landing page'e, aplikacje internetowe, integracje i automatyzacja od O.D. EMPOWER. Omów projekt bezpośrednio z Oleksandrem Dzisiakiem.",
+      "work": "Zobacz strony, aplikacje internetowe, rozszerzenia przeglądarki i własne produkty Oleksandra Dzisiaka wraz z opisem, funkcjami i technologiami.",
       "experience": "Poznaj doświadczenie Oleksandra Dzisiaka w tworzeniu aplikacji, jego umiejętności techniczne, historię pracy i CV.",
-      "contact": "Opowiedz Oleksandrowi Dzisiakowi o stronie, aplikacji lub integracji albo skontaktuj się w sprawie współpracy deweloperskiej z O.D. EMPOWER."
+      "contact": "Opowiedz Oleksandrowi Dzisiakowi o stronie, aplikacji lub integracji albo napisz, jeśli szukasz programisty do zespołu."
     }
   },
   "notFound": {
     "title": "Nie ma takiej strony",
-    "text": "Link może być nieaktualny albo adres strony się zmienił. Możesz wrócić na stronę główną.",
+    "text": "Być może link jest nieaktualny albo adres strony się zmienił.",
     "back": "Wróć na stronę główną"
   },
   "error": {
     "title": "Nie udało się wczytać strony",
-    "text": "Spróbuj ponownie załadować tę stronę.",
+    "text": "To może być chwilowy problem.",
     "retry": "Spróbuj ponownie"
   }
 }

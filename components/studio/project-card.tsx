@@ -22,7 +22,7 @@ export function ProjectCard({
   /** The first card in view is the largest paint: load its capture eagerly. */
   priority?: boolean
 }) {
-  const title = project.nda ? d.work.ndaTitle : project.title
+  const title = project.title
   return (
     <article
       className={`studio-project-card ${large ? 'project-wide' : ''}`}
@@ -39,7 +39,7 @@ export function ProjectCard({
           <div className="project-private-art">
             <LockKeyhole size={48} strokeWidth={1} />
             <span>
-              <MotionText text={d.work.confidential} />
+              <MotionText text={d.work.confidentialKind} />
             </span>
           </div>
         )}
@@ -56,7 +56,7 @@ export function ProjectCard({
           </Heading>
           <p className="project-kind">
             {project.nda
-              ? d.work.confidential
+              ? d.work.confidentialKind
               : project.petProject
                 ? d.work.independentKind
                 : d.work.commercialKind}

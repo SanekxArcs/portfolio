@@ -16,30 +16,30 @@
     "eyebrow": "Independent developer · O.D. EMPOWER",
     "line1": "I build websites",
     "line2": "and web applications",
-    "intro": "I'm Oleksandr, a developer based in Poland. I build websites and web apps for businesses, and I join teams that need development help.",
+    "intro": "I'm Oleksandr, a developer based in Poland. I take on projects for businesses and also join teams that need an extra developer.",
     "primary": "Start a project",
-    "secondary": "Explore my experience",
-    "caption": "Drag the logo to spin it, click to meet me",
+    "secondary": "See my experience",
+    "caption": "Drag the logo to spin it, or click to meet me",
     "scroll": "Scroll to explore",
     "location": "Based in Poland · Working remotely",
     "specialty": "Design, development and the details between them"
   },
   "clients": {
     "label": "Client experience",
-    "title": "Brands I’ve worked with",
-    "intro": "I've worked on projects for these clients through my jobs and collaborations.",
-    "showAll": "Explore all clients",
+    "title": "Brands I've worked with",
+    "intro": "I worked on their projects at different companies and in different teams.",
+    "showAll": "Show all clients",
     "showLess": "Show fewer clients",
     "visit": "Visit website"
   },
   "impact": {
     "title": "What my work brings to a business",
-    "intro": "Good site search and product recommendations help customers find what they need faster, and help shops sell more.",
+    "intro": "I help online shops add search and product recommendations, so customers find what they need faster and shops sell more.",
     "stats": [
       {
         "value": 39,
         "display": "{n}",
-        "label": "shops taken live"
+        "label": "shops launched"
       },
       {
         "value": 64,
@@ -49,7 +49,7 @@
       {
         "value": 200,
         "display": "€{n}k+",
-        "label": "yearly value of the projects I launched with my PM and team"
+        "label": "yearly value of the projects I launched with a project manager and team"
       },
       {
         "value": 7,
@@ -61,14 +61,14 @@
   "home": {
     "workLabel": "01 / Selected work",
     "workTitle": "Some of the things I've built",
-    "workIntro": "Client websites, work done with teams and products I've made on my own.",
-    "allWork": "Explore all work",
+    "workIntro": "Client websites, team projects and products of my own.",
+    "allWork": "See all projects",
     "servicesLabel": "02 / What I do",
     "servicesTitle": "What I can build for you",
-    "allServices": "Explore services",
+    "allServices": "See all services",
     "aboutLabel": "04 / About me",
     "aboutTitle": "You work directly with me",
-    "aboutText": "I'm Oleksandr Dzisiak, a full-stack developer and Solution Engineering Consultant. When you write to O.D. EMPOWER, I'm the one who replies. I also plan and build your project myself.",
+    "aboutText": "I'm a full-stack developer and Solution Engineering Consultant. I run O.D. EMPOWER: I answer your messages, plan your project and build it myself.",
     "aboutLink": "Get to know my experience",
     "hiring": "Building your team?",
     "hiringText": "See my work history, technical skills and CV.",
@@ -103,7 +103,7 @@
       {
         "id": "integrations",
         "title": "Integrations & automation",
-        "text": "Connect the tools you use and automate tasks your team repeats every day.",
+        "text": "I connect the tools you use and automate the tasks your team repeats every day.",
         "deliverables": [
           "API connections and data workflows",
           "Custom calculators and document generation",
@@ -112,8 +112,8 @@
       },
       {
         "id": "improvements",
-        "title": "Make good products better",
-        "text": "Fix what slows people down in an existing site or app, from awkward screens to slow pages.",
+        "title": "Improving existing products",
+        "text": "I fix what makes an existing site or app hard to use, from awkward screens to slow pages.",
         "deliverables": [
           "Clearer screens and mobile layouts",
           "Faster pages and accessibility fixes",
@@ -125,15 +125,15 @@
     "faq": [
       {
         "q": "How much will my project cost?",
-        "a": "It depends on what needs to be built. Send me a short description, and I'll ask any missing questions before giving you an estimate."
+        "a": "It depends on what needs to be built. Send me a short description, and I'll ask about anything that's missing before giving you an estimate."
       },
       {
         "q": "Can you improve an existing website?",
-        "a": "Yes. Share your current website and what is getting in the way. We can look at the interface, performance, content structure or a specific feature."
+        "a": "Yes. Send me a link to your site and tell me what's getting in the way. We can look at the interface, performance, content structure or a specific feature."
       },
       {
         "q": "Do I need a finished specification?",
-        "a": "No. A short explanation of your business, the problem and what you want to achieve is a useful starting point."
+        "a": "No. A short explanation of your business, the problem and what you want to achieve is enough to start with."
       },
       {
         "q": "Who will I work with?",
@@ -166,13 +166,13 @@
   "work": {
     "label": "Selected work & experiments",
     "title": "Projects I've worked on",
-    "intro": "Client work, projects built with teams and my own tools. Each page explains what the project does and what I worked on.",
+    "intro": "Client work, team projects and tools of my own. Each page explains what the project does and what I worked on.",
     "all": "All work",
     "commercial": "Commercial work",
-    "independent": "My own projects",
+    "independent": "Personal projects",
     "confidential": "Confidential work",
     "commercialKind": "Commercial project",
-    "independentKind": "Own project",
+    "independentKind": "Personal project",
     "view": "Explore project",
     "back": "All projects",
     "overview": "The project",
@@ -188,11 +188,18 @@
     "empty": "No projects in this category.",
     "mobilePreview": "Mobile website preview",
     "extension": "View extension",
-    "watchDemo": "Watch the demo"
+    "watchDemo": "Watch the demo",
+    "confidentialKind": "Confidential project",
+    "ndaTitles": {
+      "confidential-commerce": "Renewable energy store",
+      "confidential-launch": "Product launch site",
+      "confidential-campaign": "Campaign landing page",
+      "confidential-nuxt-commerce": "Multilingual online store"
+    }
   },
   "openSource": {
     "title": "My open-source work",
-    "intro": "I contribute to tools I use every day. Some of this code is already released, and some is still in review.",
+    "intro": "I contribute to tools I use every day. Some of my code is already released, and some is still in review.",
     "items": [
       {
         "name": "Windhawk",
@@ -205,14 +212,14 @@
           },
           {
             "value": "430+",
-            "label": "people installed them"
+            "label": "people have installed my mods"
           },
           {
             "value": "6",
             "label": "pull requests merged"
           }
         ],
-        "text": "I wrote and maintain three mods. Taskbar Mini Folders adds folders with a 2×2 icon preview to the Windows 11 taskbar. Automatic Folder Icons uses a folder's own icon file without desktop.ini. Language Cursor shows the current keyboard layout next to the mouse pointer.",
+        "text": "I wrote and maintain three mods. Taskbar Mini Folders adds folders with a 2×2 icon preview to the Windows 11 taskbar. Automatic Folder Icons takes an icon file kept inside a folder and shows it as that folder's icon, with no desktop.ini needed. Language Cursor shows the current keyboard layout next to the mouse pointer.",
         "links": [
           {
             "label": "Taskbar Mini Folders",
@@ -242,10 +249,10 @@
             "label": "pull requests in review"
           }
         ],
-        "text": "One pull request lets you name custom shortcuts and shows a short note beside the pointer about what an action did. The other reworks the Actions Ring: several rings, folders, reordering and one action per item. Both are open for review. I've also redesigned the Pointer settings page, but haven't submitted that yet.",
+        "text": "One pull request lets you name custom shortcuts and shows a short note beside the pointer about what an action did. The other reworks the Actions Ring: several rings, folders, reordering and one action per item. I've also redesigned the Pointer settings page, but haven't submitted that yet.",
         "links": [
           {
-            "label": "Pull request: Actions Rings",
+            "label": "Pull request: Actions Ring",
             "url": "https://github.com/AprilNEA/OpenLogi/pull/2843"
           },
           {
@@ -256,19 +263,19 @@
         "compare": [
           {
             "label": "Actions Ring",
-            "caption": "Before: one ring with eight fixed slots. After: several named rings with any number of items, folders and drag-to-reorder, with the ring shown at its real size.",
+            "caption": "Before: one ring with eight fixed slots. After: several named rings with any number of items, folders and drag-to-reorder. The settings preview shows the ring at its real size.",
             "before": "/content/openlogi-actions-ring-before.webp",
             "after": "/content/openlogi-actions-ring-after.webp"
           },
           {
             "label": "Named shortcuts",
-            "caption": "Before: a button set to a key combination showed only the raw keys, like Ctrl+Shift+P. After: you can name it, for example Command palette, and the name shows everywhere.",
+            "caption": "Before: a button set to a key combination showed only the raw keys, like Ctrl+Shift+P. After: you can name it, for example “Command palette”, and the name shows everywhere.",
             "before": "/content/openlogi-custom-shortcut-button-before.webp",
             "after": "/content/openlogi-custom-shortcut-button-after.webp"
           },
           {
-            "label": "Own actions",
-            "caption": "After: an item can press keys, open an app or link, type text or run a command. You pick one kind, and the button says what will happen, like “Will replace ‘Cut’”.",
+            "label": "Custom actions",
+            "caption": "An item can press keys, open an app or link, type text or run a command. You pick one kind, and the button says what will happen, like “Will replace ‘Cut’”.",
             "before": "/content/openlogi-actions-ring-before.webp",
             "after": "/content/openlogi-own-actions-text-after.webp"
           },
@@ -288,7 +295,7 @@
   },
   "prototypes": {
     "title": "Early prototypes",
-    "intro": "Small experiments and first versions of later products. They still work, but my newer projects show my work better."
+    "intro": "Small experiments and first versions of later products. They still work, but my newer projects are better examples of what I can do."
   },
   "experience": {
     "label": "For teams & recruiters",
@@ -301,11 +308,11 @@
     "history": "Where I've worked",
     "earlier": "Earlier experience",
     "skills": "Tools I've worked with",
-    "frontend": "Frontend",
-    "backend": "Backend & data",
+    "frontend": "Front end",
+    "backend": "Back end & data",
     "devops": "Tools & delivery",
     "other": "Other skills",
-    "strengths": "How I work",
+    "strengths": "Examples from my work",
     "education": "Education",
     "courses": "Courses & recognition",
     "interests": "Beyond the day-to-day",
@@ -313,10 +320,10 @@
     "glance": "At a glance",
     "location": "Based in",
     "relocation": "Relocation",
-    "relocationYes": "Open to relocation",
+    "relocationYes": "Possible",
     "relocationNo": "Not currently relocating",
     "availability": "Availability",
-    "contract": "Collaboration",
+    "contract": "Working arrangement",
     "projects": "Projects & technical work",
     "role": "Full-stack Developer",
     "present": "Present",
@@ -329,7 +336,8 @@
     "polish": "Polish",
     "english": "English",
     "website": "Company website",
-    "contractType": "Contract"
+    "contractType": "Contract",
+    "name": "Oleksandr Dzisiak"
   },
   "contact": {
     "label": "Let's talk",
@@ -342,7 +350,7 @@
     "type": "What do you need?",
     "brief": "A little about it",
     "briefProject": "What are you building, who is it for, and what would you like to achieve?",
-    "briefHiring": "Tell me about the role, your team and the type of collaboration.",
+    "briefHiring": "Tell me about the role, your team and how you'd like to work together.",
     "budget": "Budget (optional)",
     "timeline": "Timeline (optional)",
     "unknown": "Not sure yet",
@@ -354,18 +362,18 @@
     "another": "Send another message",
     "failed": "I couldn't confirm that your message was sent. Your text is still here, so try again or email me directly:",
     "limited": "Too many messages in a short time. Try again in an hour or email me directly:",
-    "direct": "Want to contact me directly?",
+    "direct": "Prefer to contact me directly?",
     "emailAction": "Send an email",
     "phoneAction": "Call Oleksandr",
     "social": "Find me elsewhere",
     "otherType": "Something else",
-    "invalid": "Please add your name, a valid email and a short brief."
+    "invalid": "Please add your name, a valid email and a short description."
   },
   "cta": {
     "label": "Have a project in mind?",
     "title": "Tell me what you're working on",
     "button": "Get in touch",
-    "secondary": "Or explore my experience"
+    "secondary": "Or see my experience"
   },
   "footer": {
     "text": "Websites and web apps by Oleksandr Dzisiak.",
@@ -403,32 +411,32 @@
     "photo": "View profile photo",
     "logo": "View logo",
     "meet": "Click to meet me",
-    "return": "Click to return to logo",
+    "return": "Click to go back to the logo",
     "tap": "Tap to meet me",
     "tapReturn": "Tap to return"
   },
   "meta": {
     "home": "Websites and web apps by Oleksandr Dzisiak",
     "services": "Websites, applications & integrations",
-    "work": "Projects & selected work",
+    "work": "Projects by Oleksandr Dzisiak",
     "experience": "Experience & CV",
     "contact": "Start a project or discuss a role",
     "description": "Oleksandr Dzisiak builds websites, web applications and integrations through O.D. EMPOWER. See his work, services and development experience.",
     "descriptions": {
-      "services": "Explore websites, landing pages, web applications, integrations and automation by O.D. EMPOWER. Discuss your goals directly with developer Oleksandr Dzisiak.",
-      "work": "Browse websites, web applications, browser extensions and independent products built by Oleksandr Dzisiak, with project context, features and technical details.",
-      "experience": "Explore Oleksandr Dzisiak’s full-stack development experience, technical skills, work history and CV for development teams and recruiters.",
-      "contact": "Tell Oleksandr Dzisiak about a website, application or integration project, or get in touch about a development role with O.D. EMPOWER."
+      "services": "Websites, landing pages, web applications, integrations and automation by O.D. EMPOWER. Discuss your project directly with the developer, Oleksandr Dzisiak.",
+      "work": "Websites, web applications, browser extensions and personal products built by Oleksandr Dzisiak. See what each one does and how it was made.",
+      "experience": "Oleksandr Dzisiak's full-stack development experience, technical skills, work history and CV.",
+      "contact": "Tell Oleksandr Dzisiak about a website, application or integration project, or get in touch if you need a developer on your team."
     }
   },
   "notFound": {
     "title": "This page isn't here",
-    "text": "The link may be old, or the address may have changed. You can return to the home page.",
+    "text": "The link may be old, or the address may have changed.",
     "back": "Back to home"
   },
   "error": {
     "title": "This page couldn't load",
-    "text": "Please try loading this page again.",
+    "text": "This may be a temporary problem.",
     "retry": "Try again"
   }
 }
