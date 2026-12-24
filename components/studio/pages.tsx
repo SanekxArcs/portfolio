@@ -117,18 +117,13 @@ export function ServiceList({
                 <MotionText text={item.text} />
               </p>
               {detailed && (
-                <>
-                  <p className="studio-eyebrow service-includes">
-                    <MotionText text={d.services.include} />
-                  </p>
-                  <ul>
-                    {item.deliverables.map((line) => (
-                      <li key={line}>
-                        <MotionText text={line} />
-                      </li>
-                    ))}
-                  </ul>
-                </>
+                <ul>
+                  {item.deliverables.map((line) => (
+                    <li key={line}>
+                      <MotionText text={line} />
+                    </li>
+                  ))}
+                </ul>
               )}
             </div>
             <span className="service-arrow" aria-hidden="true">
@@ -390,8 +385,8 @@ export async function ProjectPage({
 						{project.nda
 							? d.work.confidential
 							: project.petProject
-								? d.work.independent
-								: d.work.commercial}
+								? d.work.independentKind
+								: d.work.commercialKind}
 					</p>
 					<div className="studio-actions">
 						{project.url && !project.nda && (
@@ -459,9 +454,6 @@ export async function ProjectPage({
 						</h2>
 						<p>
 							<MotionText text={project.description} />
-						</p>
-						<p className="case-attribution">
-							<MotionText text={d.work.attribution} />
 						</p>
 					</div>
 					<aside>
@@ -821,9 +813,6 @@ export async function ExperiencePage({locale}: {locale: Locale}) {
           <h2>
             <MotionText name="text-e-courses-1" text={e.courses} />
           </h2>
-          <p className="career-course-note">
-            <MotionText name="text-e-courseTitles-1" text={e.courseTitles} />
-          </p>
           {p.courses?.map((course, index) => (
             <article key={index}>
               <span>

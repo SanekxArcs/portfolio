@@ -37,9 +37,6 @@ export function StudioImpact({d}: {d: Dictionary}) {
       aria-labelledby="studio-impact-title"
     >
       <div className="studio-impact-heading" data-reveal>
-        <p className="studio-eyebrow">
-          <MotionText text={d.impact.label} />
-        </p>
         <h2 id="studio-impact-title">
           <MotionText text={d.impact.title} />
         </h2>

@@ -245,6 +245,54 @@ export const orderProjects = internalMutation({
   },
 })
 
+/** Key order is not stable between a JSON file and a stored document, so compare sorted. */
+function same(a: unknown, b: unknown): boolean {
+  const sorted = (value: unknown): unknown =>
+    Array.isArray(value)
+      ? value.map(sorted)
+      : value && typeof value === 'object'
+        ? Object.fromEntries(
+            Object.entries(value)
+              .sort(([x], [y]) => (x < y ? -1 : 1))
+              .map(([key, item]) => [key, sorted(item)]),
+          )
+        : value
+  return JSON.stringify(sorted(a)) === JSON.stringify(sorted(b))
+}
+
+/**
+ * Applies reviewed copy edits, each with the value it replaces. If any field has changed
+ * since the review, nothing in the call is written.
+ */
+export const applyTextEdits = internalMutation({
+  args: {
+    edits: v.array(
+      v.object({
+        table: v.union(v.literal('projects'), v.literal('experience'), v.literal('profile')),
+        id: v.string(),
+        field: v.string(),
+        old: v.any(),
+        new: v.any(),
+      }),
+    ),
+    dryRun: v.optional(v.boolean()),
+  },
+  handler: async (ctx, {edits, dryRun}) => {
+    const conflicts: string[] = []
+    for (const edit of edits) {
+      const id = ctx.db.normalizeId(edit.table, edit.id)
+      const doc = id && ((await ctx.db.get(id)) as Record<string, unknown> | null)
+      if (!id || !doc || !same(doc[edit.field], edit.old)) {
+        conflicts.push(`${edit.table}/${edit.id}.${edit.field}`)
+        continue
+      }
+      if (!dryRun) await ctx.db.patch(id, {[edit.field]: edit.new})
+    }
+    if (conflicts.length && !dryRun) throw new Error(`Changed since the review: ${conflicts.join(', ')}`)
+    return {checked: edits.length, conflicts}
+  },
+})
+
 export const pendingImages = internalQuery({
   args: {},
   handler: async (ctx) =>

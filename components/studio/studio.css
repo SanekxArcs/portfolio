@@ -677,10 +677,8 @@ body.reduce-motion .studio-header-plate {
 .service-arrow:hover {
   background: var(--card);
 }
-.service-includes {
-  margin: 24px 0 12px;
-}
 .service-description ul {
+  margin-top: 18px;
   list-style: none;
 }
 .service-description li {
@@ -1006,11 +1004,6 @@ body.reduce-motion .studio-header-plate {
   line-height: 1.9;
   white-space: pre-line;
   color: var(--muted-foreground);
-}
-.case-overview .case-attribution {
-  font-size: 13px;
-  margin-top: 32px;
-  line-height: 1.7;
 }
 .case-overview aside h3 {
   font-size: 17px;
@@ -1439,7 +1432,7 @@ body.reduce-motion .studio-header-plate {
 .career-learning > div:last-child {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.career-learning > div > :is(h2, .career-course-note) {
+.career-learning > div > h2 {
   grid-column: 1 / -1;
 }
 .career-learning article {
@@ -2101,12 +2094,6 @@ body.reduce-motion .studio-site * {
   50% {
     opacity: 0.35;
   }
-}
-.career-course-note {
-  font-size: 13px;
-  color: var(--muted-foreground);
-  margin-top: -18px;
-  margin-bottom: 30px;
 }
 html:has(body.reduce-motion) {
   scroll-behavior: auto !important;

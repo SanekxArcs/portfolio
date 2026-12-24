@@ -58,8 +58,8 @@ export function ProjectCard({
             {project.nda
               ? d.work.confidential
               : project.petProject
-                ? d.work.independent
-                : d.work.commercial}
+                ? d.work.independentKind
+                : d.work.commercialKind}
           </p>
         </div>
         <span className="project-tech">

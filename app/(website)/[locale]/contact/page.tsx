@@ -43,9 +43,6 @@ export default async function Page({params, searchParams}: Props) {
           <h2>
             <MotionText text={d.contact.direct} />
           </h2>
-          <p>
-            <MotionText text={d.contact.available} />
-          </p>
           <ContactIcons profile={profile} d={d} />
           <p className="studio-eyebrow">
             <MotionText text={d.contact.social} />

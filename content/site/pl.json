@@ -16,10 +16,10 @@
     "eyebrow": "Niezależny programista · O.D. EMPOWER",
     "line1": "Tworzę strony",
     "line2": "i aplikacje internetowe",
-    "intro": "Jestem Oleksandr, programista mieszkający w Polsce. Tworzę strony i aplikacje dla firm. Wspieram też zespoły w pracy nad ich projektami",
+    "intro": "Jestem Oleksandr. Mieszkam w Polsce i tworzę strony oraz aplikacje internetowe dla firm. Dołączam też do zespołów, które potrzebują programisty.",
     "primary": "Porozmawiajmy o projekcie",
     "secondary": "Poznaj moje doświadczenie",
-    "caption": "Przeciągnij logo, żeby je obrócić, kliknij, żeby mnie poznać",
+    "caption": "Obróć logo albo kliknij, żeby mnie poznać",
     "scroll": "Przewiń i odkryj",
     "location": "Mieszkam w Polsce · Pracuję zdalnie",
     "specialty": "Projektowanie, kod i wszystko pomiędzy"
@@ -27,15 +27,14 @@
   "clients": {
     "label": "Doświadczenie z klientami",
     "title": "Marki, z którymi pracowałem",
-    "intro": "Pracowałem przy projektach dla tych klientów w ramach pracy i współpracy z zespołami",
+    "intro": "Pracowałem przy ich projektach w różnych firmach i zespołach.",
     "showAll": "Zobacz wszystkich klientów",
     "showLess": "Pokaż mniej klientów",
     "visit": "Odwiedź stronę"
   },
   "impact": {
-    "label": "Wpływ w liczbach",
-    "title": "Co moja praca daje biznesowi",
-    "intro": "Dobra wyszukiwarka i rekomendacje produktów pomagają klientom szybciej znaleźć to, czego szukają, a sklepom więcej sprzedawać. Oto, co do tej pory dała moja praca.",
+    "title": "Co moja praca daje firmom",
+    "intro": "Dobra wyszukiwarka i rekomendacje produktów pomagają klientom szybciej znaleźć to, czego szukają, a sklepom więcej sprzedawać.",
     "stats": [
       {
         "value": 39,
@@ -50,26 +49,26 @@
       {
         "value": 200,
         "display": "€{n}k+",
-        "label": "roczna wartość projektów, które uruchomiłem z PM-em i zespołem"
+        "label": "roczna wartość projektów, które uruchomiłem z project managerem i zespołem"
       },
       {
         "value": 7,
         "display": "{n}+",
-        "label": "platform e-commerce, z którymi się integrowałem"
+        "label": "platform e-commerce, na których robiłem integracje"
       }
     ]
   },
   "home": {
     "workLabel": "01 / Wybrane realizacje",
-    "workTitle": "Kilka rzeczy, które zrobiłem",
-    "workIntro": "Strony dla klientów, projekty zespołowe i produkty, które stworzyłem samodzielnie",
+    "workTitle": "Wybrane projekty",
+    "workIntro": "Strony dla klientów, projekty zespołowe i moje własne produkty.",
     "allWork": "Zobacz wszystkie realizacje",
     "servicesLabel": "02 / W czym pomagam",
-    "servicesTitle": "Co mogę dla Ciebie zbudować",
+    "servicesTitle": "W czym mogę pomóc",
     "allServices": "Poznaj usługi",
     "aboutLabel": "04 / O mnie",
-    "aboutTitle": "Małe studio. Bezpośredni kontakt",
-    "aboutText": "Jestem Oleksandr Dzisiak, full-stack developer i Solution Engineering Consultant. Gdy piszesz do O.D. EMPOWER, rozmawiasz ze mną, osobą, która zaplanuje i zbuduje Twój projekt.",
+    "aboutTitle": "Rozmawiasz bezpośrednio ze mną",
+    "aboutText": "Jestem Oleksandr Dzisiak, full-stack developer i Solution Engineering Consultant. Gdy piszesz do O.D. EMPOWER, odpowiadam ja. Sam też planuję i buduję Twój projekt.",
     "aboutLink": "Poznaj moje doświadczenie",
     "hiring": "Rozbudowujesz zespół?",
     "hiringText": "Zobacz moje doświadczenie, umiejętności i CV.",
@@ -78,17 +77,16 @@
   "services": {
     "label": "Usługi",
     "title": "Strony, aplikacje i integracje",
-    "intro": "Mogę zbudować stronę, która wyjaśni, czym zajmuje się Twoja firma, narzędzie dla zespołu lub połączenie między używanymi systemami. Opowiedz, czego potrzebujesz, a wspólnie ustalimy zakres.",
-    "include": "Nad czym możemy pracować",
+    "intro": "Mogę zbudować stronę dla Twojej firmy, narzędzie dla zespołu albo integrację systemów, z których już korzystasz. Napisz, czego potrzebujesz, a wspólnie ustalimy zakres.",
     "discuss": "Porozmawiajmy o tej usłudze",
     "items": [
       {
         "id": "websites",
-        "title": "Strony internetowe i landing pages",
+        "title": "Strony internetowe i landing page'e",
         "text": "Strona, która jasno przedstawia ofertę i ułatwia klientom kontakt lub zakup.",
         "deliverables": [
           "Strony firmowe i strony kampanii",
-          "Układ na telefon i komputer oraz animacje tam, gdzie pomagają",
+          "Responsywny układ i animacje tam, gdzie pomagają",
           "Struktura stron i podstawowa konfiguracja SEO"
         ]
       },
@@ -99,25 +97,25 @@
         "deliverables": [
           "Produkty dla klientów i MVP",
           "Panele i wewnętrzne narzędzia biznesowe",
-          "Ekrany, formularze i połączenia danych"
+          "Interfejsy, formularze i praca z danymi"
         ]
       },
       {
         "id": "integrations",
         "title": "Integracje i automatyzacja",
-        "text": "Połącz używane narzędzia i zautomatyzuj zadania, które zespół wykonuje codziennie.",
+        "text": "Połączę narzędzia, z których korzystasz, i zautomatyzuję zadania, które zespół powtarza codziennie.",
         "deliverables": [
-          "Połączenia API i przepływy danych",
+          "Integracje przez API i wymiana danych",
           "Kalkulatory i generowanie dokumentów",
-          "Automatyzacja i narzędzia z AI"
+          "Automatyzacja i narzędzia oparte na AI"
         ]
       },
       {
         "id": "improvements",
         "title": "Rozwój istniejących produktów",
-        "text": "Popraw to, co utrudnia korzystanie z obecnej strony lub aplikacji, od niewygodnych ekranów po wolne ładowanie.",
+        "text": "Poprawię to, co przeszkadza w korzystaniu z obecnej strony lub aplikacji: od niewygodnych ekranów po wolne ładowanie.",
         "deliverables": [
-          "Czytelniejsze ekrany i układ mobilny",
+          "Czytelniejszy interfejs i wygodna wersja mobilna",
           "Szybsze ładowanie i poprawki dostępności",
           "Porządkowanie kodu i komponenty do ponownego użycia"
         ]
@@ -148,20 +146,20 @@
     "title": "Jak będziemy pracować",
     "items": [
       {
-        "title": "Poznajemy potrzeby",
+        "title": "Rozmowa",
         "text": "Opowiadasz, czego potrzebujesz, kto będzie z tego korzystać i co dziś nie działa."
       },
       {
-        "title": "Ustalamy kierunek",
+        "title": "Plan",
         "text": "Ustalamy, co zbudować najpierw, jak to zrobić i ile to będzie kosztować."
       },
       {
-        "title": "Tworzymy",
-        "text": "Buduję rozwiązanie i pokazuję postępy, żeby był czas na Twoje uwagi."
+        "title": "Realizacja",
+        "text": "Buduję i na bieżąco pokazuję postępy, żeby był czas na Twoje uwagi."
       },
       {
-        "title": "Uruchamiamy",
-        "text": "Testujemy, publikujemy i ustalamy, co będzie wymagać dalszego wsparcia."
+        "title": "Start",
+        "text": "Testujemy, publikujemy i ustalamy, co dalej ze wsparciem i rozwojem."
       }
     ]
   },
@@ -171,30 +169,30 @@
     "intro": "Prace dla klientów, projekty zespołowe i moje własne narzędzia. Przy każdym opisuję, do czego służy i nad czym pracowałem.",
     "all": "Wszystkie",
     "commercial": "Komercyjne",
-    "independent": "Niezależne projekty",
+    "independent": "Własne projekty",
     "confidential": "Projekty poufne",
+    "commercialKind": "Projekt komercyjny",
+    "independentKind": "Projekt własny",
     "view": "Poznaj projekt",
     "back": "Wszystkie projekty",
     "overview": "O projekcie",
     "features": "Co zawiera",
     "stack": "Technologie",
-    "gallery": "Z bliska",
+    "gallery": "Zrzuty ekranu",
     "visit": "Odwiedź stronę",
     "code": "Zobacz kod",
     "related": "Następny projekt",
-    "nda": "Tożsamość klienta, zdjęcia i linki są poufne. Opis obejmuje wyłącznie informacje dopuszczone do publikacji.",
+    "nda": "Nazwa klienta, zdjęcia i linki są poufne. Opis zawiera tylko to, co mogę pokazać publicznie.",
     "ndaTitle": "Projekt poufny",
     "imageAlt": "Zrzut ekranu projektu",
-    "attribution": "Kontekst i szczegóły realizacji z mojego portfolio. Projekty komercyjne mogą obejmować pracę zespołową; nie jest to rekomendacja klientów dla studia.",
     "empty": "Brak projektów w tej kategorii.",
     "mobilePreview": "Podgląd strony na telefonie",
     "extension": "Zobacz rozszerzenie",
     "watchDemo": "Obejrzyj demo"
   },
   "openSource": {
-    "label": "Open source",
-    "title": "Kod, który przyjęły inne zespoły",
-    "intro": "Rozwijam narzędzia open source, z których sam korzystam na co dzień. Ich opiekunowie przejrzeli ten kod i udostępnili go swoim użytkownikom.",
+    "title": "Moja praca przy open source",
+    "intro": "Rozwijam narzędzia, z których sam korzystam na co dzień. Część tego kodu jest już wydana, a część czeka na code review.",
     "items": [
       {
         "name": "Windhawk",
@@ -211,7 +209,7 @@
           },
           {
             "value": "6",
-            "label": "scalonych pull requestów"
+            "label": "przyjętych pull requestów"
           }
         ],
         "text": "Napisałem i utrzymuję trzy mody. Taskbar Mini Folders dodaje do paska zadań Windows 11 foldery z podglądem ikon 2×2. Automatic Folder Icons używa własnej ikony folderu bez desktop.ini. Language Cursor pokazuje bieżący układ klawiatury obok kursora myszy.",
@@ -241,10 +239,10 @@
           },
           {
             "value": "2",
-            "label": "pull requesty w recenzji"
+            "label": "pull requesty w trakcie code review"
           }
         ],
-        "text": "Moje dwa pull requesty pozwalają nazywać własne skróty i pokazują przy kursorze krótką notkę, co zrobiła akcja, a także przebudowują Actions Ring: kilka pierścieni, foldery, zmiana kolejności i jedna jasna akcja na element. Oba czekają na recenzję. Przeprojektowałem też stronę ustawień wskaźnika; tej pracy jeszcze nie zgłosiłem.",
+        "text": "Pierwszy pull request pozwala nazywać własne skróty i pokazuje przy kursorze, co zrobiła akcja. Drugi przebudowuje Actions Ring: kilka pierścieni, foldery, zmiana kolejności i jedna akcja na element. Oba czekają na code review. Przeprojektowałem też stronę ustawień wskaźnika, ale tej zmiany jeszcze nie zgłosiłem.",
         "links": [
           {
             "label": "Pull request: Actions Rings",
@@ -270,13 +268,13 @@
           },
           {
             "label": "Własne akcje",
-            "caption": "Po: element może nacisnąć klawisze, otworzyć aplikację lub link, wpisać tekst albo uruchomić polecenie. Wybierasz jeden rodzaj, a przycisk mówi, co się stanie, np. „Zastąpi ‘Wytnij’”.",
+            "caption": "Po: element może nacisnąć klawisze, otworzyć aplikację lub link, wpisać tekst albo uruchomić polecenie. Wybierasz jeden rodzaj, a przycisk pokazuje, co się stanie, np. „Zastąpi «Wytnij»”.",
             "before": "/content/openlogi-actions-ring-before.webp",
             "after": "/content/openlogi-own-actions-text-after.webp"
           },
           {
             "label": "Strona wskaźnika",
-            "caption": "Dwie wyważone kolumny, jeden styl dla wszystkich przełączników i ustawienia, które pojawiają się tylko wtedy, gdy mają znaczenie. Dopracowana w dziewięciu iteracjach.",
+            "caption": "Dwie kolumny, jeden styl przełączników i ustawienia widoczne tylko wtedy, gdy są potrzebne.",
             "before": "/content/openlogi-pointer-before.webp",
             "after": "/content/openlogi-pointer-after.webp",
             "status": "Jeszcze nie zgłoszone"
@@ -295,7 +293,7 @@
   "experience": {
     "label": "Dla zespołów i rekruterów",
     "title": "Moje doświadczenie w programowaniu",
-    "intro": "Pracowałem nad stronami, aplikacjami, integracjami i wsparciem technicznym dla klientów. Tu znajdziesz historię mojej pracy i konkretne zadania.",
+    "intro": "Pracowałem nad stronami, aplikacjami i integracjami, zajmowałem się też wsparciem technicznym klientów.",
     "download": "Pobierz CV",
     "cvLanguage": "CV po angielsku",
     "contact": "Porozmawiajmy o współpracy",
@@ -317,7 +315,7 @@
     "relocation": "Relokacja",
     "relocationYes": "Gotowość do relokacji",
     "relocationNo": "Obecnie bez relokacji",
-    "availability": "Dostępność",
+    "availability": "Wymiar pracy",
     "contract": "Forma współpracy",
     "projects": "Projekty i szczegóły techniczne",
     "role": "Full-stack Developer",
@@ -331,8 +329,7 @@
     "polish": "Polski",
     "english": "Angielski",
     "website": "Strona firmy",
-    "contractType": "Kontrakt",
-    "courseTitles": "Oficjalne nazwy kursów pozostają w języku oryginalnym."
+    "contractType": "Kontrakt"
   },
   "contact": {
     "label": "Porozmawiajmy",
@@ -341,7 +338,7 @@
     "project": "Mam projekt",
     "hiring": "Szukam programisty",
     "name": "Twoje imię",
-    "email": "Twój email",
+    "email": "Twój e-mail",
     "type": "Czego potrzebujesz?",
     "brief": "Kilka słów o pomyśle",
     "briefProject": "Co chcesz zbudować, dla kogo i jaki cel chcesz osiągnąć?",
@@ -350,35 +347,34 @@
     "timeline": "Termin (opcjonalnie)",
     "unknown": "Jeszcze nie wiem",
     "submit": "Wyślij wiadomość",
-    "note": "Wiadomość zostanie zapisana i wysłana do mnie emailem. Użyję Twoich danych tylko po to, by odpowiedzieć.",
+    "note": "Wiadomość zostanie zapisana i wysłana do mnie e-mailem. Użyję Twoich danych tylko po to, by odpowiedzieć.",
     "sending": "Wysyłanie…",
     "sentTitle": "Wiadomość wysłana",
-    "sent": "Dziękuję. Mam Twoją wiadomość i odpowiem emailem.",
+    "sent": "Dziękuję. Mam Twoją wiadomość i odpowiem e-mailem.",
     "another": "Wyślij kolejną wiadomość",
     "failed": "Nie udało się potwierdzić wysłania wiadomości. Tekst nadal tu jest, więc spróbuj ponownie albo napisz bezpośrednio:",
     "limited": "Za dużo wiadomości w krótkim czasie. Spróbuj za godzinę albo napisz bezpośrednio:",
     "direct": "Wolisz skontaktować się bezpośrednio?",
-    "emailAction": "Napisz email",
+    "emailAction": "Napisz e-mail",
     "phoneAction": "Zadzwoń do Oleksandra",
     "social": "Znajdź mnie również tutaj",
     "otherType": "Coś innego",
-    "invalid": "Podaj imię, poprawny email i krótki opis.",
-    "available": "Możesz do mnie napisać lub zadzwonić."
+    "invalid": "Podaj imię, poprawny e-mail i krótki opis."
   },
   "cta": {
     "label": "Masz projekt?",
     "title": "Opowiedz mi, nad czym pracujesz",
-    "button": "Opowiedz o swoim projekcie",
+    "button": "Napisz do mnie",
     "secondary": "Lub poznaj moje doświadczenie"
   },
   "footer": {
     "text": "Strony i aplikacje internetowe Oleksandra Dzisiaka.",
     "top": "Na górę",
-    "rights": "Niezależny programista mieszkający w Polsce.",
+    "rights": "Niezależny programista, Polska.",
     "built": "Projekt i wykonanie: Oleksandr",
-    "email": "Napisz email",
+    "email": "Napisz e-mail",
     "phone": "Zadzwoń",
-    "heading": "Masz coś na myśli?",
+    "heading": "Masz pomysł na projekt?",
     "localTime": "Mój czas lokalny",
     "anyTime": "Możesz pisać do mnie o każdej porze",
     "copy": "Kopiuj e-mail",
@@ -419,14 +415,14 @@
     "contact": "Porozmawiajmy o projekcie lub współpracy",
     "description": "Oleksandr Dzisiak tworzy strony, aplikacje internetowe i integracje pod marką O.D. EMPOWER. Zobacz projekty, usługi i doświadczenie.",
     "descriptions": {
-      "services": "Poznaj strony internetowe, landing pages, aplikacje webowe, integracje i automatyzację od O.D. EMPOWER. Omów projekt bezpośrednio z Oleksandrem Dzisiakiem.",
+      "services": "Strony internetowe, landing page'e, aplikacje webowe, integracje i automatyzacja od O.D. EMPOWER. Omów projekt bezpośrednio z Oleksandrem Dzisiakiem.",
       "work": "Zobacz strony, aplikacje webowe, rozszerzenia przeglądarki i własne produkty Oleksandra Dzisiaka wraz z opisem, funkcjami i technologiami.",
       "experience": "Poznaj doświadczenie Oleksandra Dzisiaka w tworzeniu aplikacji, jego umiejętności techniczne, historię pracy i CV.",
       "contact": "Opowiedz Oleksandrowi Dzisiakowi o stronie, aplikacji lub integracji albo skontaktuj się w sprawie współpracy deweloperskiej z O.D. EMPOWER."
     }
   },
   "notFound": {
-    "title": "Nie ma tu tej strony",
+    "title": "Nie ma takiej strony",
     "text": "Link może być nieaktualny albo adres strony się zmienił. Możesz wrócić na stronę główną.",
     "back": "Wróć na stronę główną"
   },

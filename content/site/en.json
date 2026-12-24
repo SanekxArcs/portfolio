@@ -16,7 +16,7 @@
     "eyebrow": "Independent developer · O.D. EMPOWER",
     "line1": "I build websites",
     "line2": "and web applications",
-    "intro": "I'm Oleksandr, a developer based in Poland. I build websites and web apps for businesses, and I join teams that need development help",
+    "intro": "I'm Oleksandr, a developer based in Poland. I build websites and web apps for businesses, and I join teams that need development help.",
     "primary": "Start a project",
     "secondary": "Explore my experience",
     "caption": "Drag the logo to spin it, click to meet me",
@@ -27,15 +27,14 @@
   "clients": {
     "label": "Client experience",
     "title": "Brands I’ve worked with",
-    "intro": "I've worked on projects for these clients through my jobs and collaborations",
+    "intro": "I've worked on projects for these clients through my jobs and collaborations.",
     "showAll": "Explore all clients",
     "showLess": "Show fewer clients",
     "visit": "Visit website"
   },
   "impact": {
-    "label": "Impact in numbers",
     "title": "What my work brings to a business",
-    "intro": "Good site search and product recommendations help customers find what they need faster, and help shops sell more. Here's what my work has added up to so far.",
+    "intro": "Good site search and product recommendations help customers find what they need faster, and help shops sell more.",
     "stats": [
       {
         "value": 39,
@@ -62,14 +61,14 @@
   "home": {
     "workLabel": "01 / Selected work",
     "workTitle": "Some of the things I've built",
-    "workIntro": "Client websites, work done with teams and products I've made on my own",
+    "workIntro": "Client websites, work done with teams and products I've made on my own.",
     "allWork": "Explore all work",
     "servicesLabel": "02 / What I do",
     "servicesTitle": "What I can build for you",
     "allServices": "Explore services",
     "aboutLabel": "04 / About me",
-    "aboutTitle": "A small studio. Direct contact",
-    "aboutText": "I'm Oleksandr Dzisiak, a full-stack developer and Solution Engineering Consultant. When you contact O.D. EMPOWER, you speak with me, the person who will plan and build your project.",
+    "aboutTitle": "You work directly with me",
+    "aboutText": "I'm Oleksandr Dzisiak, a full-stack developer and Solution Engineering Consultant. When you write to O.D. EMPOWER, I'm the one who replies. I also plan and build your project myself.",
     "aboutLink": "Get to know my experience",
     "hiring": "Building your team?",
     "hiringText": "See my work history, technical skills and CV.",
@@ -79,7 +78,6 @@
     "label": "Services",
     "title": "Websites, apps and integrations",
     "intro": "I can build a site that explains what you do, a tool for your team or a connection between systems you already use. Tell me what you need, and we'll work out the scope together.",
-    "include": "What we can work on",
     "discuss": "Discuss this service",
     "items": [
       {
@@ -139,7 +137,7 @@
       },
       {
         "q": "Who will I work with?",
-        "a": "You'll speak with me, Oleksandr. I run O.D. EMPOWER and do the development myself."
+        "a": "With me, Oleksandr. I run O.D. EMPOWER and do the development myself."
       }
     ]
   },
@@ -148,16 +146,16 @@
     "title": "How we'll work together",
     "items": [
       {
-        "title": "Understand",
+        "title": "Talk",
         "text": "You tell me what you need, who will use it and what's not working today."
       },
       {
-        "title": "Shape",
+        "title": "Plan",
         "text": "We agree on what to build first, how to build it and what it will cost."
       },
       {
         "title": "Build",
-        "text": "I build it and show you the work as it takes shape, so there's room for feedback."
+        "text": "I build it and show you the work along the way, so you can ask for changes."
       },
       {
         "title": "Launch",
@@ -171,8 +169,10 @@
     "intro": "Client work, projects built with teams and my own tools. Each page explains what the project does and what I worked on.",
     "all": "All work",
     "commercial": "Commercial work",
-    "independent": "Independent projects",
+    "independent": "My own projects",
     "confidential": "Confidential work",
+    "commercialKind": "Commercial project",
+    "independentKind": "Own project",
     "view": "Explore project",
     "back": "All projects",
     "overview": "The project",
@@ -182,19 +182,17 @@
     "visit": "Visit website",
     "code": "View source",
     "related": "Next project",
-    "nda": "Client identity, images and links are private. The overview describes only the publicly shareable work.",
+    "nda": "The client's name, images and links are private. The description covers only what I can share.",
     "ndaTitle": "Confidential project",
     "imageAlt": "Project screenshot",
-    "attribution": "Project context and implementation details from my portfolio. Commercial work may include contributions made with a team; this is not a studio client endorsement.",
     "empty": "No projects in this category.",
     "mobilePreview": "Mobile website preview",
     "extension": "View extension",
     "watchDemo": "Watch the demo"
   },
   "openSource": {
-    "label": "Open source",
-    "title": "Code other teams accepted",
-    "intro": "I contribute to open-source tools I use every day. Their maintainers reviewed this code and shipped it to their users.",
+    "title": "My open-source work",
+    "intro": "I contribute to tools I use every day. Some of this code is already released, and some is still in review.",
     "items": [
       {
         "name": "Windhawk",
@@ -244,7 +242,7 @@
             "label": "pull requests in review"
           }
         ],
-        "text": "My two pull requests let you name custom shortcuts and show a short note beside the pointer about what an action did, and rework the Actions Ring: several rings, folders, reordering and one clear action per item. Both are open for review. I've also redesigned the Pointer settings page; that work isn't submitted yet.",
+        "text": "One pull request lets you name custom shortcuts and shows a short note beside the pointer about what an action did. The other reworks the Actions Ring: several rings, folders, reordering and one action per item. Both are open for review. I've also redesigned the Pointer settings page, but haven't submitted that yet.",
         "links": [
           {
             "label": "Pull request: Actions Rings",
@@ -276,7 +274,7 @@
           },
           {
             "label": "Pointer page",
-            "caption": "Two balanced columns, one style for every switch, and settings that appear only when they apply. Polished over nine design iterations.",
+            "caption": "Two columns, one style for every switch, and settings that appear only when they apply.",
             "before": "/content/openlogi-pointer-before.webp",
             "after": "/content/openlogi-pointer-after.webp",
             "status": "Not submitted yet"
@@ -295,7 +293,7 @@
   "experience": {
     "label": "For teams & recruiters",
     "title": "My experience as a developer",
-    "intro": "I've worked on websites, web apps, integrations and technical support for clients. Here's where I've worked and what I've done.",
+    "intro": "I've worked on websites, web apps, integrations and technical support for clients.",
     "download": "Download CV",
     "cvLanguage": "CV in English",
     "contact": "Talk about a role",
@@ -331,8 +329,7 @@
     "polish": "Polish",
     "english": "English",
     "website": "Company website",
-    "contractType": "Contract",
-    "courseTitles": "Official course titles are shown in their original language."
+    "contractType": "Contract"
   },
   "contact": {
     "label": "Let's talk",
@@ -362,13 +359,12 @@
     "phoneAction": "Call Oleksandr",
     "social": "Find me elsewhere",
     "otherType": "Something else",
-    "invalid": "Please add your name, a valid email and a short brief.",
-    "available": "You can email or call me."
+    "invalid": "Please add your name, a valid email and a short brief."
   },
   "cta": {
     "label": "Have a project in mind?",
     "title": "Tell me what you're working on",
-    "button": "Tell me about your project",
+    "button": "Get in touch",
     "secondary": "Or explore my experience"
   },
   "footer": {

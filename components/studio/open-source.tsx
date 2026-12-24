@@ -12,9 +12,6 @@ export function StudioOpenSource({d}: {d: Dictionary}) {
       aria-labelledby="studio-open-source-title"
     >
       <div className="studio-open-source-heading" data-reveal>
-        <p className="studio-eyebrow">
-          <MotionText text={s.label} />
-        </p>
         <h2 id="studio-open-source-title">
           <MotionText text={s.title} />
         </h2>

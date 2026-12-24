@@ -37,7 +37,7 @@ export async function projectSocialImage(locale: Locale, project: StudioProject)
   const mark = `data:image/svg+xml;base64,${Buffer.from(
     logo.replace('fill:#000000', 'fill:#a7ecc5'),
   ).toString('base64')}`
-  const kind = project.petProject ? d.work.independent : d.work.commercial
+  const kind = project.petProject ? d.work.independentKind : d.work.commercialKind
   const stack = project.technologies?.slice(0, 3).join(' / ')
 
   return new ImageResponse(
