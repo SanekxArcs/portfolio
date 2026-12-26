@@ -30,26 +30,27 @@
     "intro": "I worked on their projects at different companies and in different teams.",
     "showAll": "Show all clients",
     "showLess": "Show fewer clients",
-    "visit": "Visit website"
+    "visit": "Visit website",
+    "note": "I worked with these clients directly, as part of the team at the company running each project."
   },
   "impact": {
     "title": "What my work brings to a business",
     "intro": "I help online shops add search and product recommendations, so customers find what they need faster and shops sell more.",
     "stats": [
       {
-        "value": 39,
-        "display": "{n}",
+        "value": 35,
+        "display": "{n}+",
         "label": "shops launched"
       },
       {
-        "value": 64,
-        "display": "{n}",
+        "value": 60,
+        "display": "{n}+",
         "label": "online shops I've worked with"
       },
       {
-        "value": 200,
-        "display": "€{n}k+",
-        "label": "yearly value of the projects I launched with a project manager and team"
+        "value": 5,
+        "display": "{n}+",
+        "label": "years building for the web"
       },
       {
         "value": 7,

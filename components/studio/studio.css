@@ -2692,6 +2692,14 @@ body.reduce-motion .studio-project-image:hover .project-browser {
 .studio-clients-toggle:hover {
   color: var(--studio-green);
 }
+.studio-clients-note {
+  max-width: 560px;
+  margin: 16px auto 0;
+  color: var(--muted-foreground);
+  font-size: 14px;
+  text-align: center;
+  text-wrap: balance;
+}
 .studio-clients-count {
   font-family: var(--font-geist-mono), monospace;
   opacity: 0.65;

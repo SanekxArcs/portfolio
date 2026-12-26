@@ -108,6 +108,9 @@ export function StudioClients({d, clients}: {d: Dictionary; clients: Client[]}) 
         </span>
         <ChevronDown size={15} aria-hidden="true" />
       </button>
+      <p className="studio-clients-note">
+        <MotionText text={d.clients.note} />
+      </p>
     </section>
   )
 }

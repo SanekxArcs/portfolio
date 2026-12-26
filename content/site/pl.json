@@ -30,26 +30,27 @@
     "intro": "Pracowałem przy ich projektach w różnych firmach i zespołach.",
     "showAll": "Pokaż wszystkich klientów",
     "showLess": "Pokaż mniej klientów",
-    "visit": "Odwiedź stronę"
+    "visit": "Odwiedź stronę",
+    "note": "Z tymi klientami pracowałem bezpośrednio, jako część zespołu w firmie prowadzącej dany projekt."
   },
   "impact": {
     "title": "Co moja praca daje firmom",
     "intro": "Pomagam sklepom internetowym wdrażać wyszukiwarkę i rekomendacje produktów, żeby klienci szybciej znajdowali to, czego szukają, a sklepy więcej sprzedawały.",
     "stats": [
       {
-        "value": 39,
-        "display": "{n}",
+        "value": 35,
+        "display": "{n}+",
         "label": "uruchomionych sklepów"
       },
       {
-        "value": 64,
-        "display": "{n}",
-        "label": "sklepy internetowe, z którymi pracowałem"
+        "value": 60,
+        "display": "{n}+",
+        "label": "sklepów internetowych, z którymi pracowałem"
       },
       {
-        "value": 200,
-        "display": "€{n}k+",
-        "label": "roczna wartość projektów, które uruchomiłem z project managerem i zespołem"
+        "value": 5,
+        "display": "{n}+",
+        "label": "lat tworzenia stron i aplikacji internetowych"
       },
       {
         "value": 7,
